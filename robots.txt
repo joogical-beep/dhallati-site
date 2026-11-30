@@ -1,3 +1,85 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /manage/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /manage/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /manage/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /manage/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /manage/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /manage/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /manage/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /manage/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /manage/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /manage/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /manage/
+
+User-agent: Applebot
+Allow: /
+Disallow: /manage/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /manage/
+
+User-agent: CCBot
+Allow: /
+Disallow: /manage/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /manage/
+
+User-agent: YandexBot
+Allow: /
+Disallow: /manage/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /manage/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /manage/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /manage/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /manage/
+
 User-agent: *
 Allow: /
+Disallow: /manage/
+
 Sitemap: https://dhallati.com/sitemap.xml

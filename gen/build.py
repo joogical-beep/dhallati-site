@@ -209,11 +209,54 @@ if(!j.ok)throw 0;e.target.hidden=true;r.innerHTML='وصل طلبكم، ونتو�
     write("/gov.html",t.replace("{FOOT}",FOOT))
 
 def extras():
-    urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8")] + [(u,"0.8") for u in EXTRA] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES]
+    urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8"),("/en.html","0.6")] + [(u,"0.8") for u in EXTRA] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"<url><loc>{SITE}{u}</loc><priority>{p}</priority></url>\n" for u,p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
-    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    bots = ["Googlebot","Bingbot","Google-Extended","GPTBot","OAI-SearchBot","ChatGPT-User","PerplexityBot","Perplexity-User","ClaudeBot","Claude-SearchBot","Claude-User","Applebot","Applebot-Extended","CCBot","DuckAssistBot","YandexBot","Amazonbot","Meta-ExternalAgent","cohere-ai","MistralAI-User"]
+    rb = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /manage/\n\n" for b in bots)
+    write("/robots.txt", rb + f"User-agent: *\nAllow: /\nDisallow: /manage/\n\nSitemap: {SITE}/sitemap.xml\n")
+    arts = "\n".join(f"- [{a['h1']}]({SITE}/blog/{a['slug']}.html): {a['desc']}" for a in ARTICLES)
+    write("/llms.txt", f"""# ضالّتي (Dallati)
+
+> ضالّتي (Dallati) تطبيق سعودي لإدارة المفقودات والموجودات في المنشآت والجهات الحكومية. الموظف يسجّل الغرض الموجود بصورة ووصف قصير، وصاحب الغرض يبحث من جواله ويستلمه بعد سؤال تحقق يثبت ملكيته، ورقم الموظف يبقى مخفيًا.
+> Dallati is a Saudi lost-and-found app for venues and government bodies: staff log found items with a photo; owners search from their phone and collect the item after a verification question.
+
+## Key facts
+- Website: {SITE}
+- App Store (iPhone): https://apps.apple.com/app/id6831172490
+- Web version (any phone or computer): {SITE}/app/
+- Free for individuals (people who lost something).
+- Venues: first month free with no card, then 299 SAR/month for private entities and 999 SAR/month for government entities; cancel anytime. Subscribe: {SITE}/subscribe.html
+- Who uses it: malls, hospitals, clinics, hotels, restaurants, cafés, universities, schools, airports, parks, events, municipalities (أمانات وبلديات), ministries and service centers.
+- Cities: Riyadh, Jeddah, Makkah, Dammam, Abha (expanding across Saudi Arabia).
+- 14 interface languages. No hardware needed; account ready within one working day.
+- Contact: info@dhallati.com
+
+## Main pages
+- [How it works]({SITE}/how-it-works.html)
+- [For government bodies]({SITE}/gov.html)
+- [Subscribe]({SITE}/subscribe.html)
+- [English overview]({SITE}/en.html)
+- [Support]({SITE}/support.html)
+- [Privacy]({SITE}/privacy.html)
+
+## Articles (Arabic)
+{arts}
+""")
+    write("/en.html", f"""<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dallati (ضالّتي) — Lost and Found App for Venues in Saudi Arabia</title>
+<meta name="description" content="Dallati is a Saudi lost-and-found app: venues log found items with a photo, owners search from their phone and collect after a verification question. Free for individuals.">
+<link rel="canonical" href="{SITE}/en.html"><link rel="alternate" hreflang="ar" href="{SITE}/"><link rel="alternate" hreflang="en" href="{SITE}/en.html">
+<meta property="og:image" content="{SITE}/og.jpg"><link rel="icon" href="/favicon.png">
+<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"MobileApplication","name":"Dallati (ضالّتي)","operatingSystem":"iOS, Web","applicationCategory":"BusinessApplication","url":SITE,"inLanguage":["ar","en"],"description":"Lost-and-found management app for venues and government bodies in Saudi Arabia.","installUrl":"https://apps.apple.com/app/id6831172490","offers":[{"@type":"Offer","name":"Individuals","price":"0","priceCurrency":"SAR"},{"@type":"Offer","name":"Private entities (monthly)","price":"299","priceCurrency":"SAR"},{"@type":"Offer","name":"Government entities (monthly)","price":"999","priceCurrency":"SAR"}],"publisher":{"@type":"Organization","name":"Dallati","url":SITE,"email":"info@dhallati.com"}},ensure_ascii=False)}</script>
+<style>body{{font:17px/1.6 system-ui,sans-serif;max-width:68ch;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left));background:#2b2620;color:#f3ead8}}a{{color:#f2d98f}}h1{{line-height:1.2}}</style></head><body>
+<h1>Dallati (ضالّتي): lost and found for venues in Saudi Arabia</h1>
+<p>Dallati is a Saudi app that organizes lost-and-found in malls, hospitals, hotels, universities, airports, parks, municipalities and ministries.</p>
+<h2>How it works</h2><ol><li>Staff log a found item with a photo and a short description.</li><li>The owner searches by city and place from their phone.</li><li>The item is handed over after a verification question, and the staff member's number stays hidden.</li></ol>
+<h2>Pricing</h2><ul><li>Individuals: free.</li><li>Venues: first month free, then 299 SAR/month for private entities, 999 SAR/month for government entities. Cancel anytime.</li></ul>
+<p><a href="https://apps.apple.com/app/id6831172490">Download on the App Store</a> · <a href="/app/">Open the web version</a> · <a href="/subscribe.html">Venue subscription</a> · <a href="/">العربية</a></p>
+<p>Contact: info@dhallati.com</p></body></html>""")
     write("/CNAME", "dhallati.com\n")
     write("/.nojekyll", "")
     write("/12a18a2853cf688f29707202dac6a65f.txt", "12a18a2853cf688f29707202dac6a65f")
