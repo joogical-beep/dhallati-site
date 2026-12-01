@@ -73,7 +73,7 @@ def head(title, desc, path, extra_ld):
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{('<link rel="alternate" hreflang="ar" href="'+SITE+'/"><link rel="alternate" hreflang="en" href="'+SITE+'/en.html"><link rel="alternate" hreflang="x-default" href="'+SITE+'/">') if path=="/" else ""}
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ضالّتي">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
