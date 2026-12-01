@@ -1,6 +1,7 @@
 import json, os, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from articles import ARTICLES
+from en_pages import EN_PAGES
 from pages import build_pages, CITIES, build_pay
 import home_live as HL
 
@@ -208,14 +209,44 @@ try{{const x=await fetch("https://gtgnekbrkczlszrwwuaz.supabase.co/functions/v1/
 if(!j.ok)throw 0;e.target.hidden=true;r.innerHTML='وصل طلبكم، ونتواصل معكم خلال يوم عمل. <a href="/dallati-gov.pdf" download>نزّل ورقة التعريف بضالّتي (PDF)</a>';}}catch(_){{r.textContent="ما وصل الطلب، راسلونا على info@dhallati.com"}}}});</script>"""
     write("/gov.html",t.replace("{FOOT}",FOOT))
 
+EN_CSS = "body{font:17px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif;max-width:72ch;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left)) 64px;background:#2b2620;color:#f3ead8}a{color:#f2d98f}h1{line-height:1.2;color:#f2d98f}h2{margin-top:2em}.answer{background:#3a322b;border-inline-start:4px solid #f2d98f;border-radius:10px;padding:14px 18px}.tip{background:#3a322b;border-radius:10px;padding:12px 16px;margin:20px 0}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}th,td{border:1px solid #4e433a;padding:8px;text-align:start;vertical-align:top}thead th{background:#3a322b}details{border-bottom:1px solid #4e433a;padding:10px 0}summary{cursor:pointer;font-weight:600}.meta,footer{color:#c9bba6;font-size:.9rem}footer{margin-top:48px;border-top:1px solid #4e433a;padding-top:16px}li{margin:6px 0}"
+
+def en_page(p):
+    path = f"/en/{p['slug']}.html"
+    org = {"@type":"Organization","name":"Dallati (ضالّتي)","url":SITE,"logo":SITE+"/icon.png","email":"info@dhallati.com","sameAs":SOCIAL}
+    art = {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"datePublished":p["date"],"dateModified":p["date"],
+           "inLanguage":"en","mainEntityOfPage":SITE+path,"image":SITE+"/og.jpg","author":org,"publisher":org}
+    fq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p["faq"]]}
+    bc = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Dallati","item":SITE+"/en.html"},
+        {"@type":"ListItem","position":2,"name":p["h1"],"item":SITE+path}]}
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (art,fq,bc))
+    faqh = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q,a in p["faq"])
+    write(path, f"""<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5FMDV5HQ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{html.escape(p['title'])}</title><meta name="description" content="{html.escape(p['desc'])}">
+<link rel="canonical" href="{SITE}{path}"><link rel="alternate" hreflang="en" href="{SITE}{path}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Dallati"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="{html.escape(p['title'])}"><meta property="og:description" content="{html.escape(p['desc'])}"><meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}/og.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="apple-itunes-app" content="app-id=6831172490"><meta name="theme-color" content="#2b2620">
+<link rel="icon" href="/favicon.png"><style>{EN_CSS}</style>{ld}</head><body>
+<p class="meta"><a href="/en.html">Dallati</a> / Guides</p>
+<main><article><h1>{html.escape(p['h1'])}</h1><p class="meta">Updated {p['date']}</p>
+<p class="answer">{html.escape(p['answer'])}</p>
+{p['body']}<h2>Frequently asked questions</h2>{faqh}</article></main>
+<footer>Dallati (ضالّتي): lost-and-found app for venues in Saudi Arabia. Contact: info@dhallati.com<br>
+<a href="/en.html">English overview</a> | <a href="https://apps.apple.com/app/id6831172490">App Store</a> | <a href="/app/">Web version</a> | <a href="/subscribe.html">Venue subscription</a> | <a href="/">العربية</a></footer></body></html>""")
+
 def extras():
-    urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8"),("/en.html","0.6")] + [(u,"0.8") for u in EXTRA] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES]
+    urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8"),("/en.html","0.6")] + [(u,"0.8") for u in EXTRA] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES] + [(f"/en/{p['slug']}.html","0.6") for p in EN_PAGES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"<url><loc>{SITE}{u}</loc><priority>{p}</priority></url>\n" for u,p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
     bots = ["Googlebot","Bingbot","Google-Extended","GPTBot","OAI-SearchBot","ChatGPT-User","PerplexityBot","Perplexity-User","ClaudeBot","Claude-SearchBot","Claude-User","Applebot","Applebot-Extended","CCBot","DuckAssistBot","YandexBot","Amazonbot","Meta-ExternalAgent","cohere-ai","MistralAI-User"]
     rb = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /manage/\n\n" for b in bots)
     write("/robots.txt", rb + f"User-agent: *\nAllow: /\nDisallow: /manage/\n\nSitemap: {SITE}/sitemap.xml\n")
+    enl = "\n".join(f"- [{p['title']}]({SITE}/en/{p['slug']}.html): {p['desc']}" for p in EN_PAGES)
     arts = "\n".join(f"- [{a['h1']}]({SITE}/blog/{a['slug']}.html): {a['desc']}" for a in ARTICLES)
     write("/llms.txt", f"""# ضالّتي (Dallati)
 
@@ -243,6 +274,9 @@ def extras():
 
 ## Articles (Arabic)
 {arts}
+
+## Guides (English)
+{enl}
 """)
     write("/en.html", f"""<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dallati (ضالّتي) — Lost and Found App for Venues in Saudi Arabia</title>
@@ -256,6 +290,7 @@ def extras():
 <h2>How it works</h2><ol><li>Staff log a found item with a photo and a short description.</li><li>The owner searches by city and place from their phone.</li><li>The item is handed over after a verification question, and the staff member's number stays hidden.</li></ol>
 <h2>Pricing</h2><ul><li>Individuals: free.</li><li>Venues: first month free, then 299 SAR/month for private entities, 999 SAR/month for government entities. Cancel anytime.</li></ul>
 <p><a href="https://apps.apple.com/app/id6831172490">Download on the App Store</a> · <a href="/app/">Open the web version</a> · <a href="/subscribe.html">Venue subscription</a> · <a href="/">العربية</a></p>
+<h2>Guides</h2><ul>{"".join(f'<li><a href="/en/{p["slug"]}.html">{html.escape(p["h1"])}</a></li>' for p in EN_PAGES)}</ul>
 <p>Contact: info@dhallati.com</p></body></html>""")
     write("/CNAME", "dhallati.com\n")
     write("/.nojekyll", "")
@@ -266,5 +301,5 @@ def extras():
 
 EXTRA, _ = build_pages(head, FOOT, ORG, SITE, APP, write, html, DL)
 build_pay(head, FOOT, ORG, write)
-home(); gov(); blog_index(); [article(a) for a in ARTICLES]; extras()
+home(); gov(); blog_index(); [article(a) for a in ARTICLES]; [en_page(p) for p in EN_PAGES]; extras()
 print("ok", len(ARTICLES))
