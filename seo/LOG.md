@@ -1,3 +1,4 @@
 # SEO log
 
 - 2026-12-01 | Searches: «تطبيق مفقودات للمنشآت السعودية», «lost and found app Saudi Arabia», «ضالتي مفقودات», «مفقودات الرياض» | dhallati.com: not found | Seen: mafqudat.sa, amanfind.com, tagmefy.com, onshobbak.com, mafqud.net, x.com/Dhallaty (different account), haraj, alriyadh.gov.sa, kkia.sa | Done: English guide /en/lost-and-found-management-saudi-arabia.html (direct answer, comparison table, FAQPage), linked from en.html, sitemap, llms.txt
+- 2026-12-02 | Searches: «نظام مفقودات للمستشفيات», «dhallati.com ضالتي», «hotel lost and found software Saudi Arabia», «مفقودات جدة أين أبحث عن غرض مفقود» | dhallati.com: not found | Seen: faundit.com (hotels, has llms.txt), ilost.co, ileftmystuff.com, flexkeeping.com, haraj (جده/مكه/القصيم مفقودات), sabq.org | Done: first region page /regions/qassim.html (direct answer, steps, venue checklist, FAQPage+WebPage+Breadcrumb), reusable gen/regions.py, footer links site-wide, sitemap, llms.txt

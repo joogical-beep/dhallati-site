@@ -22,6 +22,9 @@
 - [Support](https://dhallati.com/support.html)
 - [Privacy](https://dhallati.com/privacy.html)
 
+## Regions (Arabic)
+- [المفقودات في منطقة القصيم](https://dhallati.com/regions/qassim.html): بريدة وعنيزة والرس والبكيرية والمذنب. Venues in this region can join now; their found items appear in search once they register.
+
 ## Articles (Arabic)
 - [كيف تدير المفقودات في المول بدون فوضى؟](https://dhallati.com/blog/lost-and-found-malls.html): خطوات عملية لإدارة المفقودات والموجودات في المولات والمراكز التجارية: التسجيل، الحفظ، التسليم الآمن، وتجربة زوار لا تُنسى.
 - [مفقودات المستشفى: كيف يرجع الغرض لصاحبه بأمان؟](https://dhallati.com/blog/hospital-lost-and-found.html): كيف تنظّم المستشفيات والمجمعات الطبية مفقودات المراجعين والمرضى وتسلّمها لأصحابها بأمان وخصوصية.
