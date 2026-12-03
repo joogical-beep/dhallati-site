@@ -98,7 +98,7 @@ FOOT = f"""<footer>ضالّتي، تطبيق سعودي لإدارة المفق�
 <p><a href="/how-it-works.html">كيف يعمل</a> <a href="/support.html">الدعم</a> <a href="/privacy.html">سياسة الخصوصية</a> <a href="/delete-account.html">حذف الحساب</a></p>
 <p>{CITY_LINKS}</p></footer></div></body></html>"""
 
-ORG = {"@context":"https://schema.org","@type":"Organization","name":"ضالّتي","alternateName":["Dallati","Dalati","ضالتي"],"url":SITE,
+ORG = {"@context":"https://schema.org","@type":"Organization","name":"ضالّتي","alternateName":["ضالّتي للمفقودات","ضالتي مفقودات","تطبيق ضالتي","Dallati","Dhallati","Dalati","ضالتي"],"url":SITE,
        "logo":SITE+"/icon.png","email":"info@dhallati.com","areaServed":"SA"}
 
 def write(path, text):
@@ -112,7 +112,7 @@ def home():
            ("هل نحتاج أجهزة أو تركيب؟","لا، يكفي جوال iPhone، وكل شيء يتم عن بُعد، ونجهّز حسابكم خلال يوم عمل."),
            ("كيف نضمن أن الغرض يرجع لصاحبه؟","بسؤال تحقق قبل التسليم، والتواصل داخل التطبيق ورقم الموظف مخفي."),
            ("كم لغة يدعم؟","14 لغة لخدمة جميع الزوار.")]
-    app = {"@context":"https://schema.org","@type":"MobileApplication","name":"ضالّتي","alternateName":["Dallati","Dalati","ضالتي"],
+    app = {"@context":"https://schema.org","@type":"MobileApplication","name":"ضالّتي","alternateName":["ضالّتي للمفقودات","ضالتي مفقودات","تطبيق ضالتي","Dallati","Dhallati","Dalati","ضالتي"],
            "operatingSystem":"iOS","applicationCategory":"BusinessApplication","url":SITE,"downloadUrl":APP,
            "offers":[{"@type":"Offer","price":"299","priceCurrency":"SAR","description":"اشتراك شهري للجهات الخاصة"},
                      {"@type":"Offer","price":"999","priceCurrency":"SAR","description":"اشتراك شهري للجهات الحكومية"}]}
@@ -122,7 +122,7 @@ def home():
     faqh = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faq)
     t = head("ضالّتي (ضالتي) Dallati | تطبيق مفقودات للمنشآت في السعودية",
              "ضالّتي (Dallati) تطبيق مفقودات سعودي لإدارة المفقودات في المولات والمستشفيات والمطاعم والفنادق والجهات الحكومية: تسجيل بالصور، بحث ومطابقة، وتسليم آمن.",
-             "/", [ORG, {"@context":"https://schema.org","@type":"WebSite","name":"ضالّتي","alternateName":["Dallati","ضالتي"],"url":SITE,"inLanguage":"ar"}, app, fq])
+             "/", [ORG, {"@context":"https://schema.org","@type":"WebSite","name":"ضالّتي","alternateName":["ضالّتي للمفقودات","ضالتي مفقودات","Dallati","Dhallati","ضالتي"],"url":SITE,"inLanguage":"ar"}, app, fq])
     t += HL.hero(APP, WEBAPP) + HL.JOURNEY + f"""<main>
 <div class="plans" style="margin-top:36px">
 <div class="p"><h3>للأفراد: ضاع منك شيء؟</h3><p class="soft">مجانًا. ابحث وبلّغ من جوالك.</p><div class="btns">{DL}</div></div>

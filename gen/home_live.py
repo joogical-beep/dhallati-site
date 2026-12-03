@@ -39,7 +39,7 @@ CSS = """
 """
 def hero(APP, WEBAPP):
     import json
-    return f"""<section class="live"><h1 class="brandh">ضالّتي (ضالتي) | تطبيق مفقودات في السعودية</h1><p class="ask" id="ask" aria-live="polite">ضاع منك شيء؟</p>
+    return f"""<section class="live"><h1 class="brandh">ضالّتي للمفقودات (ضالتي) | تطبيق مفقودات في السعودية</h1><p class="ask" id="ask" aria-live="polite">ضاع منك شيء؟</p>
 <p class="sub">ابحث الحين بين الأغراض اللي سجّلتها الجهات والمنشآت. وإذا ما لقيته، بلّغ عنه وننبهك أول ما ينلقى.</p>
 <form class="finder" id="finder" role="search"><div class="frow">
 <input id="fq" placeholder="اكتب وش ضاع منك: جوال أسود، محفظة بنية…" aria-label="وش ضاع منك">
