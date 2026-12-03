@@ -120,7 +120,7 @@ def home():
     if SOCIAL: ORG["sameAs"] = SOCIAL
     posts = "".join(f'<li><a href="/blog/{a["slug"]}.html"><b>{html.escape(a["h1"])}</b><span class="soft">{html.escape(a["desc"][:90])}…</span></a></li>' for a in ARTICLES[:6])
     faqh = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faq)
-    t = head("ضالّتي (ضالتي) Dallati | تطبيق مفقودات للمنشآت في السعودية",
+    t = head("ضالّتي للمفقودات (ضالتي) | تطبيق مفقودات للمنشآت في السعودية",
              "ضالّتي (Dallati) تطبيق مفقودات سعودي لإدارة المفقودات في المولات والمستشفيات والمطاعم والفنادق والجهات الحكومية: تسجيل بالصور، بحث ومطابقة، وتسليم آمن.",
              "/", [ORG, {"@context":"https://schema.org","@type":"WebSite","name":"ضالّتي","alternateName":["ضالّتي للمفقودات","ضالتي مفقودات","Dallati","Dhallati","ضالتي"],"url":SITE,"inLanguage":"ar"}, app, fq])
     t += HL.hero(APP, WEBAPP) + HL.JOURNEY + f"""<main>
