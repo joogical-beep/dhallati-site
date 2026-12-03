@@ -34,11 +34,12 @@ CSS = """
 .trust b{display:block;color:var(--butter);margin-bottom:4px}
 .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .badges span{border:1px solid var(--line);border-radius:99px;padding:6px 14px;color:var(--soft);font-size:.92rem}
+.brandh{font-size:1rem;font-weight:600;color:var(--soft);margin:0 0 6px}
 .langs{display:flex;gap:16px;overflow:hidden;white-space:nowrap;color:var(--soft);margin-top:10px;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
 """
 def hero(APP, WEBAPP):
     import json
-    return f"""<section class="live"><h1 class="ask" id="ask" aria-live="polite">ضاع منك شيء؟</h1>
+    return f"""<section class="live"><h1 class="brandh">ضالّتي (ضالتي) | تطبيق مفقودات في السعودية</h1><p class="ask" id="ask" aria-live="polite">ضاع منك شيء؟</p>
 <p class="sub">ابحث الحين بين الأغراض اللي سجّلتها الجهات والمنشآت. وإذا ما لقيته، بلّغ عنه وننبهك أول ما ينلقى.</p>
 <form class="finder" id="finder" role="search"><div class="frow">
 <input id="fq" placeholder="اكتب وش ضاع منك: جوال أسود، محفظة بنية…" aria-label="وش ضاع منك">
