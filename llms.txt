@@ -22,6 +22,10 @@
 - [Support](https://dhallati.com/support.html)
 - [Privacy](https://dhallati.com/privacy.html)
 
+## Guides by place (Arabic)
+- [أدلة المفقودات حسب المكان](https://dhallati.com/guides/)
+- [مفقودات مطار الملك خالد](https://dhallati.com/guides/kkia-lost-and-found.html): إذا فقدت غرضًا في مطار الملك خالد الدولي بالرياض، توجّه إلى مكتب المفقودات في دور الوصول بالصالة اللي كنت فيها، أو اتصل بالرقم الموحد للمطار 920020090، والمكاتب تعمل 24 ساعة حسب موقع المطار الرسمي. وإذا كانت المفقودة حقيبتك المشحونة، راجع مكتب خدمات الأمتعة في منطقة استلام الحقائب واطلب رقم متابعة. (Dallati is independent and not affiliated with this place.)
+
 ## Regions (Arabic)
 - [المفقودات في منطقة القصيم](https://dhallati.com/regions/qassim.html): بريدة وعنيزة والرس والبكيرية والمذنب. Venues in this region can join now; their found items appear in search once they register.
 

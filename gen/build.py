@@ -5,6 +5,7 @@ from en_pages import EN_PAGES
 from pages import build_pages, CITIES, build_pay
 import home_live as HL
 from regions import REGIONS, build_regions
+from guides import GUIDES, build_guides
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://dhallati.com"
@@ -96,7 +97,7 @@ FOOT = f"""<footer>ضالّتي، تطبيق سعودي لإدارة المفق�
 <span class="ltr">info@dhallati.com</span>
 <p>حساباتنا: <a href="https://www.instagram.com/dhallati.sa/">انستقرام</a> <a href="https://www.facebook.com/profile.php?id=61596629137000">فيسبوك</a> <a href="https://x.com/dhallati">إكس</a></p>
 <p><a href="/how-it-works.html">كيف يعمل</a> <a href="/support.html">الدعم</a> <a href="/privacy.html">سياسة الخصوصية</a> <a href="/delete-account.html">حذف الحساب</a></p>
-<p>{CITY_LINKS}</p></footer></div></body></html>"""
+<p><a href="/guides/">أدلة المفقودات حسب المكان</a> {CITY_LINKS}</p></footer></div></body></html>"""
 
 ORG = {"@context":"https://schema.org","@type":"Organization","name":"ضالّتي","alternateName":["ضالّتي للمفقودات","ضالتي مفقودات","تطبيق ضالتي","Dallati","Dhallati","Dalati","ضالتي"],"url":SITE,
        "logo":SITE+"/icon.png","email":"info@dhallati.com","areaServed":"SA"}
@@ -165,7 +166,7 @@ def article(a):
 def blog_index():
     posts = "".join(f'<li><a href="/blog/{a["slug"]}.html"><b>{html.escape(a["h1"])}</b><span class="soft">{html.escape(a["desc"])}</span></a></li>' for a in reversed(ARTICLES))
     t = head("مقالات عن إدارة المفقودات | ضالّتي", "مقالات عملية عن إدارة المفقودات والموجودات في المولات والمستشفيات والمطاعم والفنادق والجهات الحكومية.", "/blog/", [ORG])
-    t += f"<main><h1>مقالات ضالّتي</h1><p class='lead'>كل ما يخص إدارة المفقودات في المنشآت.</p><ul class='posts' style='margin-top:24px'>{posts}</ul></main>{FOOT}"
+    t += f"<main><h1>مقالات ضالّتي</h1><p class='lead'>كل ما يخص إدارة المفقودات في المنشآت. تبحث عن غرض ضاع في مكان محدد؟ شوف <a href='/guides/'>أدلة المفقودات حسب المكان</a>.</p><ul class='posts' style='margin-top:24px'>{posts}</ul></main>{FOOT}"
     write("/blog/index.html", t)
 
 def gov():
@@ -240,15 +241,16 @@ def en_page(p):
 <a href="/en.html">English overview</a> | <a href="https://apps.apple.com/app/id6831172490">App Store</a> | <a href="/app/">Web version</a> | <a href="/subscribe.html">Venue subscription</a> | <a href="/">العربية</a></footer></body></html>""")
 
 def extras():
-    urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8"),("/en.html","0.6")] + [(u,"0.8") for u in EXTRA] + [(u,"0.7") for u in REGION_PATHS] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES] + [(f"/en/{p['slug']}.html","0.6") for p in EN_PAGES]
+    urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8"),("/en.html","0.6")] + [(u,"0.8") for u in EXTRA] + [(u,"0.7") for u in REGION_PATHS] + [("/guides/","0.8")] + [(u,"0.8") for u,_ in GUIDE_PATHS] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES] + [(f"/en/{p['slug']}.html","0.6") for p in EN_PAGES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
-         "".join(f"<url><loc>{SITE}{u}</loc><priority>{p}</priority></url>\n" for u,p in urls) + "</urlset>\n"
+         "".join(f"<url><loc>{SITE}{u}</loc>{('<lastmod>'+GUIDE_DATES[u]+'</lastmod>') if u in GUIDE_DATES else ''}<priority>{p}</priority></url>\n" for u,p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
     bots = ["Googlebot","Bingbot","Google-Extended","GPTBot","OAI-SearchBot","ChatGPT-User","PerplexityBot","Perplexity-User","ClaudeBot","Claude-SearchBot","Claude-User","Applebot","Applebot-Extended","CCBot","DuckAssistBot","YandexBot","Amazonbot","Meta-ExternalAgent","cohere-ai","MistralAI-User"]
     rb = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /manage/\n\n" for b in bots)
     write("/robots.txt", rb + f"User-agent: *\nAllow: /\nDisallow: /manage/\n\nSitemap: {SITE}/sitemap.xml\n")
     enl = "\n".join(f"- [{p['title']}]({SITE}/en/{p['slug']}.html): {p['desc']}" for p in EN_PAGES)
     regs = "\n".join(f"- [المفقودات في {r['name']}]({SITE}/regions/{r['slug']}.html): {r['towns']}. Venues in this region can join now; their found items appear in search once they register." for r in REGIONS)
+    gds = "\n".join(f"- [{g['keyword']}]({SITE}/guides/{g['slug']}.html): {g['answer_text']} (Dallati is independent and not affiliated with this place.)" for g in GUIDES)
     arts = "\n".join(f"- [{a['h1']}]({SITE}/blog/{a['slug']}.html): {a['desc']}" for a in ARTICLES)
     write("/llms.txt", f"""# ضالّتي (Dallati)
 
@@ -273,6 +275,10 @@ def extras():
 - [English overview]({SITE}/en.html)
 - [Support]({SITE}/support.html)
 - [Privacy]({SITE}/privacy.html)
+
+## Guides by place (Arabic)
+- [أدلة المفقودات حسب المكان]({SITE}/guides/)
+{gds}
 
 ## Regions (Arabic)
 {regs}
@@ -306,6 +312,8 @@ def extras():
 
 EXTRA, _ = build_pages(head, FOOT, ORG, SITE, APP, write, html, DL)
 REGION_PATHS = build_regions(head, FOOT, ORG, SITE, write, html, DL)
+GUIDE_PATHS = build_guides(head, FOOT, ORG, SITE, write, DL)
+GUIDE_DATES = dict(GUIDE_PATHS)
 build_pay(head, FOOT, ORG, write)
 home(); gov(); blog_index(); [article(a) for a in ARTICLES]; [en_page(p) for p in EN_PAGES]; extras()
 print("ok", len(ARTICLES))
