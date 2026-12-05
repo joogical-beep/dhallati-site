@@ -1,6 +1,6 @@
 # كلمات البحث (Google autocomplete SA, Dec 3 2026)
 ## أماكن (أقوى طلب)
-مفقودات مطار الملك خالد ✅ https://dhallati.com/guides/kkia-lost-and-found.html | مفقودات مطار الرياض | مفقودات مطار جدة / الملك عبدالعزيز | مفقودات مطار الدمام
+مفقودات مطار الملك خالد ✅ https://dhallati.com/guides/kkia-lost-and-found.html | مفقودات مطار الرياض | ✅ مفقودات مطار جدة / الملك عبدالعزيز (/guides/jeddah-airport-lost-and-found.html) | مفقودات مطار الدمام
 ✅ مفقودات مترو الرياض (/guides/riyadh-metro-lost-and-found.html) | رقم مفقودات المترو | مفقودات حافلات/باصات الرياض | مفقودات قطار الرياض | مفقودات قطار الحرمين
 ✅ مفقودات الحرم المكي (/guides/masjid-alharam-lost-and-found.html) | مفقودات الحرم النبوي | مكتب مفقودات الحرم
 مفقودات الرياض بارك | مفقودات الرياض جاليري | مفقودات موسم الرياض | مفقودات البوليفارد
@@ -16,3 +16,4 @@
 
 ## صفحات منجزة
 - ✅ مفقودات مطار الملك خالد → https://dhallati.com/guides/kkia-lost-and-found.html (2026-12-04)
+- ✅ مفقودات مطار جدة → https://dhallati.com/guides/jeddah-airport-lost-and-found.html (2026-12-05)
