@@ -4,7 +4,7 @@
 ✅ مفقودات مترو الرياض (/guides/riyadh-metro-lost-and-found.html) | رقم مفقودات المترو | مفقودات حافلات/باصات الرياض | مفقودات قطار الرياض | ✅ مفقودات قطار الحرمين (/guides/haramain-train-lost-and-found.html)
 ✅ مفقودات الحرم المكي (/guides/masjid-alharam-lost-and-found.html) | ✅ مفقودات الحرم النبوي (/guides/masjid-nabawi-lost-and-found.html) | مكتب مفقودات الحرم
 مفقودات الرياض بارك | مفقودات الرياض جاليري | مفقودات موسم الرياض | مفقودات البوليفارد
-مفقودات الخطوط السعودية | مفقودات طيران ناس | مفقودات طيران الرياض | مفقودات تاكسي الرياض
+✅ مفقودات الخطوط السعودية (/guides/saudia-lost-and-found.html) | مفقودات طيران ناس | مفقودات طيران الرياض | مفقودات تاكسي الرياض
 مفقودات مكة | مفقودات المدينة المنورة | مفقودات الدمام | مفقودات البلدية
 ## مواقف شخصية
 ✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / كريم / الطائرة | ضاع جوالي كيف القاه | جوالي ضاع وهو مقفل
@@ -19,3 +19,5 @@
 - ✅ مفقودات مطار جدة → https://dhallati.com/guides/jeddah-airport-lost-and-found.html (2026-12-05)
 - ✅ مفقودات الحرم النبوي → https://dhallati.com/guides/masjid-nabawi-lost-and-found.html (2026-12-06)
 - ✅ مفقودات قطار الحرمين → https://dhallati.com/guides/haramain-train-lost-and-found.html (2026-12-07)
+- ✅ بلاغ مفقودات ابشر → https://dhallati.com/guides/absher-lost-documents-report.html (2026-12-08)
+- ✅ مفقودات الخطوط السعودية → https://dhallati.com/guides/saudia-lost-and-found.html (2026-12-08)
