@@ -1,6 +1,6 @@
 # كلمات البحث (Google autocomplete SA, Dec 3 2026)
 ## أماكن (أقوى طلب)
-مفقودات مطار الملك خالد ✅ https://dhallati.com/guides/kkia-lost-and-found.html | مفقودات مطار الرياض | ✅ مفقودات مطار جدة / الملك عبدالعزيز (/guides/jeddah-airport-lost-and-found.html) | مفقودات مطار الدمام
+مفقودات مطار الملك خالد ✅ https://dhallati.com/guides/kkia-lost-and-found.html | مفقودات مطار الرياض | ✅ مفقودات مطار جدة / الملك عبدالعزيز (/guides/jeddah-airport-lost-and-found.html) | ✅ مفقودات مطار الدمام (/guides/dammam-airport-lost-and-found.html)
 ✅ مفقودات مترو الرياض (/guides/riyadh-metro-lost-and-found.html) | رقم مفقودات المترو | مفقودات حافلات/باصات الرياض | مفقودات قطار الرياض | ✅ مفقودات قطار الحرمين (/guides/haramain-train-lost-and-found.html)
 ✅ مفقودات الحرم المكي (/guides/masjid-alharam-lost-and-found.html) | ✅ مفقودات الحرم النبوي (/guides/masjid-nabawi-lost-and-found.html) | مكتب مفقودات الحرم
 مفقودات الرياض بارك | مفقودات الرياض جاليري | مفقودات موسم الرياض | مفقودات البوليفارد
@@ -21,4 +21,5 @@
 - ✅ مفقودات قطار الحرمين → https://dhallati.com/guides/haramain-train-lost-and-found.html (2026-12-07)
 - ✅ بلاغ مفقودات ابشر → https://dhallati.com/guides/absher-lost-documents-report.html (2026-12-08)
 - ✅ مفقودات الخطوط السعودية → https://dhallati.com/guides/saudia-lost-and-found.html (2026-12-08)
+- ✅ مفقودات مطار الدمام → https://dhallati.com/guides/dammam-airport-lost-and-found.html (2026-12-09)
 - 2026-12-09 | Searches: «طيران ناس مفقودات», «flynas lost items» | no official flynas source found (skipped) | Done: guide /guides/forgot-phone-on-plane.html (GACA 1929 escalation, Apple/Google find-device links, airline vs airport responsibility, 4-Q FAQ) | Next: مفقودات البوليفارد / الرياض بارك
