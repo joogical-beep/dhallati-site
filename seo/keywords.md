@@ -7,7 +7,7 @@
 ✅ مفقودات الخطوط السعودية (/guides/saudia-lost-and-found.html) | مفقودات طيران ناس | مفقودات طيران الرياض | مفقودات تاكسي الرياض
 مفقودات مكة | مفقودات المدينة المنورة | مفقودات الدمام | مفقودات البلدية
 ## مواقف شخصية
-✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / كريم / الطائرة | ضاع جوالي كيف القاه | جوالي ضاع وهو مقفل
+✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / كريم / ✅ الطائرة (/guides/forgot-phone-on-plane.html) | ضاع جوالي كيف القاه | جوالي ضاع وهو مقفل
 ضاعت محفظتي وش اسوي | ضاع مفتاح سيارتي وش الحل | ضاعت بطاقة الصراف / الاحوال ايش اسوي
 ## عام
 مفقودات الرياض | مفقودات | اغراض مفقودة | ✅ بلاغ مفقودات ابشر (/guides/absher-lost-documents-report.html) | مكتب المفقودات | lost and found riyadh
@@ -21,3 +21,4 @@
 - ✅ مفقودات قطار الحرمين → https://dhallati.com/guides/haramain-train-lost-and-found.html (2026-12-07)
 - ✅ بلاغ مفقودات ابشر → https://dhallati.com/guides/absher-lost-documents-report.html (2026-12-08)
 - ✅ مفقودات الخطوط السعودية → https://dhallati.com/guides/saudia-lost-and-found.html (2026-12-08)
+- 2026-12-09 | Searches: «طيران ناس مفقودات», «flynas lost items» | no official flynas source found (skipped) | Done: guide /guides/forgot-phone-on-plane.html (GACA 1929 escalation, Apple/Google find-device links, airline vs airport responsibility, 4-Q FAQ) | Next: مفقودات البوليفارد / الرياض بارك
