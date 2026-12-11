@@ -7,7 +7,7 @@
 ✅ مفقودات الخطوط السعودية (/guides/saudia-lost-and-found.html) | مفقودات طيران ناس | مفقودات طيران الرياض | مفقودات تاكسي الرياض
 مفقودات مكة | مفقودات المدينة المنورة | مفقودات الدمام | مفقودات البلدية
 ## مواقف شخصية
-✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / كريم / ✅ الطائرة (/guides/forgot-phone-on-plane.html) | ضاع جوالي كيف القاه | ✅ جوالي ضاع وهو مقفل (/guides/lost-phone-turned-off.html)
+✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / ✅ كريم (/guides/forgot-phone-careem.html) / ✅ الطائرة (/guides/forgot-phone-on-plane.html) | ضاع جوالي كيف القاه | ✅ جوالي ضاع وهو مقفل (/guides/lost-phone-turned-off.html)
 ضاعت محفظتي وش اسوي | ضاع مفتاح سيارتي وش الحل | ✅ ضاعت بطاقة الصراف (/guides/lost-bank-card-what-to-do.html) / الاحوال ايش اسوي
 ## عام
 مفقودات الرياض | مفقودات | اغراض مفقودة | ✅ بلاغ مفقودات ابشر (/guides/absher-lost-documents-report.html) | مكتب المفقودات | lost and found riyadh
@@ -26,3 +26,5 @@
 - ✅ ضاعت بطاقة الصراف → https://dhallati.com/guides/lost-bank-card-what-to-do.html (2026-12-10)
 - ✅ جوالي ضاع وهو مقفل → https://dhallati.com/guides/lost-phone-turned-off.html (2026-12-10)
 - 2026-12-10 | Visibility: «ضالتي مفقودات», «جوالي ضاع وهو مقفل», «مفقودات مطار الدمام» → dhallati.com not shown | الرياض بارك / البوليفارد: no official lost-and-found source found (skipped) | Done: guide /guides/lost-phone-turned-off.html (Apple/Google official support sources, linked from blog lost-phone) | Next: ضاع مفتاح سيارتي / مفقودات طيران ناس if official source appears
+- ✅ نسيت جوالي في كريم → https://dhallati.com/guides/forgot-phone-careem.html (2026-12-11)
+- 2026-12-11 | Visibility: «ضالتي مفقودات», «نسيت جوالي في اوبر», «مفقودات مطار الملك خالد» → dhallati.com not shown | حافلات الرياض: no official lost-and-found source found (skipped) | Done: guide /guides/forgot-phone-careem.html (Careem help-center steps, 30-day storage, SA return fee, linked from uber guide, lost-phone-turned-off, blog lost-phone) | Next: ضاع مفتاح سيارتي / ضاعت محفظتي وش اسوي
