@@ -5,7 +5,7 @@
 ✅ مفقودات الحرم المكي (/guides/masjid-alharam-lost-and-found.html) | ✅ مفقودات الحرم النبوي (/guides/masjid-nabawi-lost-and-found.html) | مكتب مفقودات الحرم
 مفقودات الرياض بارك | مفقودات الرياض جاليري | مفقودات موسم الرياض | مفقودات البوليفارد
 ✅ مفقودات الخطوط السعودية (/guides/saudia-lost-and-found.html) | مفقودات طيران ناس | مفقودات طيران الرياض | مفقودات تاكسي الرياض
-مفقودات مكة | مفقودات المدينة المنورة | مفقودات الدمام | مفقودات البلدية
+مفقودات مكة | مفقودات المدينة المنورة | مفقودات الدمام | ✅ مفقودات البلدية (/guides/municipality-lost-and-found.html)
 ## مواقف شخصية
 ✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / ✅ كريم (/guides/forgot-phone-careem.html) / ✅ الطائرة (/guides/forgot-phone-on-plane.html) | ضاع جوالي كيف القاه | ✅ جوالي ضاع وهو مقفل (/guides/lost-phone-turned-off.html)
 ضاعت محفظتي وش اسوي | ضاع مفتاح سيارتي وش الحل | ✅ ضاعت بطاقة الصراف (/guides/lost-bank-card-what-to-do.html) / الاحوال ايش اسوي
@@ -28,3 +28,5 @@
 - 2026-12-10 | Visibility: «ضالتي مفقودات», «جوالي ضاع وهو مقفل», «مفقودات مطار الدمام» → dhallati.com not shown | الرياض بارك / البوليفارد: no official lost-and-found source found (skipped) | Done: guide /guides/lost-phone-turned-off.html (Apple/Google official support sources, linked from blog lost-phone) | Next: ضاع مفتاح سيارتي / مفقودات طيران ناس if official source appears
 - ✅ نسيت جوالي في كريم → https://dhallati.com/guides/forgot-phone-careem.html (2026-12-11)
 - 2026-12-11 | Visibility: «ضالتي مفقودات», «نسيت جوالي في اوبر», «مفقودات مطار الملك خالد» → dhallati.com not shown | حافلات الرياض: no official lost-and-found source found (skipped) | Done: guide /guides/forgot-phone-careem.html (Careem help-center steps, 30-day storage, SA return fee, linked from uber guide, lost-phone-turned-off, blog lost-phone) | Next: ضاع مفتاح سيارتي / ضاعت محفظتي وش اسوي
+- ✅ مفقودات البلدية → https://dhallati.com/guides/municipality-lost-and-found.html (2026-12-12)
+- 2026-12-12 | Visibility: «ضالتي مفقودات», «نسيت جوالي في كريم», «مفقودات الحرم المكي», «ضاعت بطاقة الصراف» → dhallati.com not shown | الرياض جاليري / تاكسي الرياض / طيران الرياض: no official lost-and-found source found (skipped); wallet & car keys already covered by blog | Done: guide /guides/municipality-lost-and-found.html (Riyadh Municipality «الإبلاغ عن المفقودات» + 940/مدينتي, Balady 199040, 940 nationwide per Makkah municipality; linked from parks + amanat blogs, metro guide) | Found: rmp.alriyadh.gov.sa lists official «Lost and Found (Riyadh Buses and Metro)» and «(Riyadh Airport)» services — could strengthen metro guide source | Next: English «lost and found Riyadh» hub page
