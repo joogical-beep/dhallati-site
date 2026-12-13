@@ -10,7 +10,7 @@
 ✅ نسيت جوالي في اوبر (/guides/forgot-phone-uber.html) / ✅ كريم (/guides/forgot-phone-careem.html) / ✅ الطائرة (/guides/forgot-phone-on-plane.html) | ضاع جوالي كيف القاه | ✅ جوالي ضاع وهو مقفل (/guides/lost-phone-turned-off.html)
 ضاعت محفظتي وش اسوي | ضاع مفتاح سيارتي وش الحل | ✅ ضاعت بطاقة الصراف (/guides/lost-bank-card-what-to-do.html) / الاحوال ايش اسوي
 ## عام
-مفقودات الرياض | مفقودات | اغراض مفقودة | ✅ بلاغ مفقودات ابشر (/guides/absher-lost-documents-report.html) | مكتب المفقودات | lost and found riyadh
+مفقودات الرياض | مفقودات | اغراض مفقودة | ✅ بلاغ مفقودات ابشر (/guides/absher-lost-documents-report.html) | مكتب المفقودات | ✅ lost and found riyadh (/en/lost-and-found-riyadh.html)
 ## ملاحظة
 "ضالتي" وحدها = نتائج دعاء/معنى الكلمة؛ نحتاج نربط الاسم بـ"مفقودات" دائمًا: «ضالّتي للمفقودات».
 
@@ -30,3 +30,5 @@
 - 2026-12-11 | Visibility: «ضالتي مفقودات», «نسيت جوالي في اوبر», «مفقودات مطار الملك خالد» → dhallati.com not shown | حافلات الرياض: no official lost-and-found source found (skipped) | Done: guide /guides/forgot-phone-careem.html (Careem help-center steps, 30-day storage, SA return fee, linked from uber guide, lost-phone-turned-off, blog lost-phone) | Next: ضاع مفتاح سيارتي / ضاعت محفظتي وش اسوي
 - ✅ مفقودات البلدية → https://dhallati.com/guides/municipality-lost-and-found.html (2026-12-12)
 - 2026-12-12 | Visibility: «ضالتي مفقودات», «نسيت جوالي في كريم», «مفقودات الحرم المكي», «ضاعت بطاقة الصراف» → dhallati.com not shown | الرياض جاليري / تاكسي الرياض / طيران الرياض: no official lost-and-found source found (skipped); wallet & car keys already covered by blog | Done: guide /guides/municipality-lost-and-found.html (Riyadh Municipality «الإبلاغ عن المفقودات» + 940/مدينتي, Balady 199040, 940 nationwide per Makkah municipality; linked from parks + amanat blogs, metro guide) | Found: rmp.alriyadh.gov.sa lists official «Lost and Found (Riyadh Buses and Metro)» and «(Riyadh Airport)» services — could strengthen metro guide source | Next: English «lost and found Riyadh» hub page
+- ✅ lost and found riyadh → https://dhallati.com/en/lost-and-found-riyadh.html (2026-12-13)
+- 2026-12-13 | Visibility: «lost and found riyadh», «ضالتي مفقودات», «مفقودات مترو الرياض», «مفقودات البلدية» → dhallati.com not shown | Done: English hub /en/lost-and-found-riyadh.html (KKIA 920020090 + terminal offices re-verified on kkia.sa, metro/bus 19933, Riyadh Municipality Balagh 940/My City, Uber/Careem, ID/card/phone; quick-reference table, 5-Q FAQ; linked from en.html, EN venue guide, cities/riyadh) | Next: ضاع جوالي كيف القاه / مفقودات مكة hub

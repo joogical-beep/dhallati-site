@@ -1,6 +1,93 @@
 # English pages under /en/ — keep these fully English.
 EN_PAGES = [
 {
+"slug": "lost-and-found-riyadh",
+"date": "2026-12-13",
+"title": "Lost and Found Riyadh: How to Get Your Item Back | Dallati",
+"h1": "Lost and found in Riyadh: how to get your item back",
+"desc": "Lost and found in Riyadh: who to contact for items lost at King Khalid Airport, on Riyadh Metro and buses, in parks and public places, in Uber or Careem, and what to do about lost ID, cards and phones.",
+"answer": "Lost and found in Riyadh depends on where you lost the item. At King Khalid International Airport, go to the Lost & Found office on the arrivals floor of your terminal or call the airport's unified number 920020090 (offices open 24/7, per the airport's website). On Riyadh Metro or Riyadh buses, call the public transport unified number 19933 to open a lost-item ticket. In parks, walkways and public markets, report it to Riyadh Municipality through the \"Balagh 940\" service in the My City (Madinati) app or by calling 940, available 24/7. For a mall, hospital, hotel or restaurant, contact that venue directly, and for Uber or Careem rides, use the app's lost-item option.",
+"body": """
+<h2>Quick reference: who to contact in Riyadh</h2>
+<div class="tbl"><table>
+<thead><tr><th>Where you lost it</th><th>Official channel</th><th>Source</th></tr></thead>
+<tbody>
+<tr><th>King Khalid International Airport (RUH)</th><td>Lost &amp; Found office on the arrivals floor of your terminal, open 24/7, or call 920020090</td><td><a href="https://kkia.sa/en/Services/Baggage-Services" rel="noopener">KKIA Baggage Services</a></td></tr>
+<tr><th>Riyadh Metro and Riyadh buses</th><td>Call the public transport unified number 19933 and ask for a lost-item ticket</td><td><a href="https://www.arabnews.com/node/2588427" rel="noopener">Arab News, Riyadh Public Transport Control Center</a></td></tr>
+<tr><th>Parks, walkways, public markets</th><td>\"Balagh 940\" in the My City (Madinati) app, or call 940 (24/7)</td><td><a href="https://alriyadh.gov.sa/en/content/reporting-lost-items" rel="noopener">Riyadh Municipality: Reporting lost items</a></td></tr>
+<tr><th>Uber ride</th><td>In the app: Your Trips, choose the trip, I lost an item, contact driver</td><td><a href="https://www.uber.com/en-SA/newsroom/lost-and-found-index-saudi" rel="noopener">Uber Saudi Arabia</a></td></tr>
+<tr><th>Careem ride</th><td>In the app: Activities, choose the ride, Get help with this ride, I lost an item</td><td><a href="https://help.careem.com/hc/en-us/articles/360001144688-Reporting-lost-item" rel="noopener">Careem Help Center</a></td></tr>
+<tr><th>Mall, hospital, hotel, restaurant, university, event</th><td>The venue's own reception, security or customer service, through its official channels</td><td>The venue itself</td></tr>
+</tbody></table></div>
+
+<h2>King Khalid International Airport</h2>
+<p>According to the airport's Baggage Services page, Lost &amp; Found offices are on the arrivals floor and work 24 hours a day, 7 days a week:</p>
+<ul>
+<li><b>Terminals 1 and 2:</b> arrivals floor, next to Starbucks.</li>
+<li><b>Terminals 3 and 4:</b> arrivals floor, after the baggage carousel.</li>
+<li><b>Terminal 5:</b> arrivals floor, near the Alrajhi ATM.</li>
+</ul>
+<p>Phone: <b>920020090</b>. If you left something <b>on the plane</b>, contact your airline through its official channels as well, because the aircraft is the airline's responsibility. If your <b>checked bag</b> did not arrive, report it at the baggage services desk in the reclaim area before leaving the airport and keep the reference number.</p>
+
+<h2>Riyadh Metro and Riyadh buses</h2>
+<ol>
+<li><b>Still in the station:</b> tell station staff or security straight away, with the line, direction and time.</li>
+<li><b>Already left:</b> call the unified number <b>19933</b>. According to the Riyadh Public Transport Control Center, a complaint ticket is opened and sent to you by text message or email.</li>
+<li><b>Follow up with the ticket number</b> until the item is returned.</li>
+</ol>
+<p>Have ready: the line colour or bus number, the boarding and exit stations, the approximate time, and a description only the owner would know.</p>
+
+<h2>Parks, walkways and public places</h2>
+<p>Riyadh Municipality's \"Reporting lost items\" page lists two channels for items lost in public places such as parks and markets:</p>
+<ul>
+<li><b>My City (Madinati) app:</b> open the \"Balagh 940\" service, describe what happened, set the exact location by GPS and attach photos if you have them.</li>
+<li><b>Call 940:</b> the municipality's center receives reports 24/7 and forwards them to the relevant department.</li>
+</ul>
+<p>Before reporting, go back to the exact spot and ask the guards, cleaners or kiosk staff nearby; people who find something usually hand it to the closest staff member. If the park was hosting an event, ask the event's information desk first.</p>
+
+<h2>Malls, hospitals, hotels, restaurants and other venues</h2>
+<ol>
+<li>Contact the venue as soon as you notice, through its reception, security or customer service.</li>
+<li>Give the date, the approximate time and the exact spot (floor, entrance, shop, room or table).</li>
+<li>Describe a detail that is not visible from outside: a sticker, the lock screen, a mark inside a bag, what is in a wallet. Venues use this to confirm you are the owner.</li>
+<li>Ask for a reference number or the name of the person you spoke to, and follow up.</li>
+</ol>
+
+<h2>If what you lost is your phone, ID or bank card</h2>
+<ul>
+<li><b>Phone:</b> from another device, use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> to see the last location and mark the phone as lost.</li>
+<li><b>Bank card:</b> freeze or stop it straight away from your bank's app or official channels, then check recent transactions.</li>
+<li><b>Saudi national ID and civil documents:</b> report the loss through Absher (My Services, Civil Affairs, Report Lost Documents). Once reported, the lost card is cancelled, so check the place where you lost it first. Our <a href="/guides/absher-lost-documents-report.html">Arabic guide</a> walks through the steps. For other documents, follow the official Absher or Jawazat channels, and contact your embassy for a foreign passport.</li>
+</ul>
+<div class="tip">Never transfer money to someone who calls or messages saying they found your item. Deal only with the official channels of the airport, transport operator, municipality or venue.</div>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is not affiliated with King Khalid Airport, Riyadh Metro, Riyadh buses, Riyadh Municipality, Uber or Careem, and it is not an official channel for any of them. It helps when the place where you lost something is a venue that has registered on Dallati: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For venues in Riyadh: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities, cancel anytime. <a href="/subscribe.html">Subscribe</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://kkia.sa/en/Services/Baggage-Services" rel="noopener">King Khalid International Airport: Baggage Services (Lost &amp; Found offices)</a></li>
+<li><a href="https://kkia.sa/en/News/Riyadh-Airports-Launches-the-New-Lost-Found-Offices-at-KKIA" rel="noopener">Riyadh Airports: new Lost &amp; Found offices at KKIA</a></li>
+<li><a href="https://www.arabnews.com/node/2588427" rel="noopener">Arab News: inside the Riyadh public transport operations center (19933)</a></li>
+<li><a href="https://alriyadh.gov.sa/en/content/reporting-lost-items" rel="noopener">Riyadh Municipality: Reporting lost items</a></li>
+<li><a href="https://www.uber.com/en-SA/newsroom/lost-and-found-index-saudi" rel="noopener">Uber Saudi Arabia: lost items</a></li>
+<li><a href="https://help.careem.com/hc/en-us/articles/360001144688-Reporting-lost-item" rel="noopener">Careem Help Center: Reporting a lost item</a></li>
+<li><a href="https://www.sayidaty.net/node/1679141" rel="noopener">Sayidaty: Civil Affairs on cancelling a reported ID</a></li>
+</ul>
+""",
+"faq": [
+("Where is the lost and found at Riyadh airport?", "At King Khalid International Airport, Lost & Found offices are on the arrivals floor: Terminals 1 and 2 next to Starbucks, Terminals 3 and 4 after the baggage carousel, and Terminal 5 near the Alrajhi ATM. They are open 24/7 and the airport's unified number is 920020090."),
+("What is the Riyadh Metro lost and found number?", "Call the Riyadh public transport unified number 19933. A lost-item ticket is opened and sent to you by text or email so you can follow up. The same number serves Riyadh buses."),
+("I lost something in a park in Riyadh. Who do I report it to?", "Riyadh Municipality takes lost-item reports for public places through the Balagh 940 service in the My City (Madinati) app or by calling 940, 24/7. Ask guards and staff at the park first."),
+("I left my phone in an Uber or Careem in Riyadh. What do I do?", "Use the ride's lost-item option in the app to contact the driver or captain. If the lost item is your phone, sign in from another device and give an alternative number."),
+("Is Dallati the official lost and found for Riyadh?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with the airport, metro, municipality or ride-hailing apps. It helps when the venue where you lost your item has registered on Dallati."),
+],
+},
+{
 "slug": "lost-and-found-management-saudi-arabia",
 "date": "2026-12-01",
 "title": "Lost and Found Management for Venues in Saudi Arabia: A Practical Guide",
@@ -45,6 +132,7 @@ EN_PAGES = [
 <ul>
 <li>Free for individuals who lost something: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a> on any phone or computer.</li>
 <li>Venues: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities. Cancel anytime. <a href="/subscribe.html">Subscribe</a>.</li>
+<li>Lost something in Riyadh? See <a href="/en/lost-and-found-riyadh.html">lost and found in Riyadh: who to contact</a>.</li>
 <li>Cities in the app today: Riyadh, Jeddah, Makkah, Dammam and Abha. Venues elsewhere in Saudi Arabia can join, and their items appear once they register.</li>
 </ul>
 """,
