@@ -88,6 +88,77 @@ EN_PAGES = [
 ],
 },
 {
+"slug": "jeddah-airport-lost-and-found",
+"date": "2026-12-23",
+"title": "Jeddah Airport Lost and Found: Get Your Item Back | Dallati",
+"h1": "Jeddah airport lost and found: how to get your item back",
+"desc": "Jeddah airport lost and found (King Abdulaziz International Airport, JED): where valuables go, the customer service desk in Terminal 1, who handles checked bags and items left on the plane, and how to escalate.",
+"answer": "Jeddah airport lost and found depends on what you lost. According to the Lost & Found page of King Abdulaziz International Airport (KAIA), valuables found without a baggage tag, such as passports, IDs, wallets, cash, jewellery and electronics, are handed to the Airport Police office in Administration Building 242, and the airport also lists the Customer Service office in the check-in area of Terminal 1. A checked bag with a baggage tag is the airline's responsibility, so report it to your airline before you leave the baggage hall. Anything left on the aircraft is also handled by the airline.",
+"body": """
+<h2>Who handles what at Jeddah airport</h2>
+<p>The airport's Lost &amp; Found page splits lost items into three groups, each with its own contact point:</p>
+<div class="tbl"><table>
+<thead><tr><th>What you lost</th><th>Examples</th><th>Who to contact</th></tr></thead>
+<tbody>
+<tr><th>Checked baggage with a baggage tag</th><td>A bag that did not arrive or arrived late</td><td>Your airline</td></tr>
+<tr><th>Valuables without a baggage tag</th><td>Official documents, ID, passport, wallet, cash, jewellery, electronic devices</td><td>Airport Police office, Administration Building 242, and the Customer Service office in the check-in area of Terminal 1</td></tr>
+<tr><th>Personal items without a baggage tag</th><td>Hand bags, clothes, glasses</td><td>Covered by the airport's lost-and-found service: ask the Customer Service office</td></tr>
+</tbody></table></div>
+<p>The airport also notes that items with an expiry date (such as food) and dangerous goods (such as lithium batteries) are not kept.</p>
+
+<h2>Steps to get your item back, by situation</h2>
+<ol>
+<li><b>You are still at the airport:</b> ask the nearest staff member or security officer, then go to the Customer Service office in the check-in area of Terminal 1. Give the exact place and the approximate time.</li>
+<li><b>You lost a phone, wallet, ID or passport:</b> the airport says these valuables are transferred to the Airport Police office in Administration Building 242. Ask Customer Service or security how to reach it. For a Saudi ID or iqama, also report the loss through Absher; for a foreign passport, contact your embassy as well.</li>
+<li><b>Your checked bag did not arrive:</b> do not leave the baggage reclaim area before reporting it to your airline, and keep the report (reference) number. The General Authority of Civil Aviation (GACA) confirms that passengers can claim compensation when baggage is damaged, lost or delayed.</li>
+<li><b>You left something on the plane:</b> the aircraft is the airline's responsibility. Tell the gate or arrivals staff straight away if you are still there, otherwise contact the airline through its official channels. Our guides cover <a href="/guides/saudia-lost-and-found.html">Saudia</a> and <a href="/guides/flynas-lost-and-found.html">flynas</a> (in Arabic).</li>
+<li><b>You lost it after leaving the airport</b> (Haramain train, taxi, ride app, hotel): the item is not with the airport. Contact that operator. For the Haramain High Speed Railway, the announced lost-item channel is the customer care email <b>contactcenter@hhr.sa</b>.</li>
+</ol>
+
+<h2>If your airline does not resolve it</h2>
+<p>According to GACA's "Know your rights" guide, file your complaint with the airline first and keep its reference number. If it is not resolved within 7 days, escalate to GACA with the reference number and a description of what happened, within 60 days of the incident:</p>
+<ul>
+<li>Phone: <b>1929</b></li>
+<li>Email: <b>1929@gaca.gov.sa</b></li>
+</ul>
+
+<h2>Have this ready before you ask</h2>
+<ul>
+<li>Your flight number, date and the terminal you used.</li>
+<li>The exact spot: security checkpoint, gate, waiting lounge, café, baggage belt.</li>
+<li>A detail only the owner would know: colour, brand, a sticker, the lock screen, what is inside a bag or wallet.</li>
+<li>Your ID or passport, your boarding pass or ticket, and a phone number you can answer.</li>
+<li>If it is your phone: use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> from another device to see its last location and mark it as lost.</li>
+</ul>
+<div class="tip">Never transfer money to someone who calls or messages saying they found your item. Deal only with the official channels of the airport or your airline.</div>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is not affiliated with King Abdulaziz International Airport, any airline or the Haramain train, and it is not an official channel for any of them. It helps when the place where you lost something is a venue that has registered on Dallati, such as a mall, hotel, hospital or restaurant: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages, which helps visitors who do not read Arabic.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For venues in Jeddah: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities, cancel anytime. <a href="/subscribe.html">Subscribe</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+</ul>
+<p>Also in English: <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a>. Arabic versions: <a href="/guides/jeddah-airport-lost-and-found.html" lang="ar">مفقودات مطار جدة</a> and <a href="/guides/jeddah-lost-and-found.html" lang="ar">مفقودات جدة حسب المكان</a>.</p>
+
+<h2>Sources</h2>
+<p>Channels and locations come from the official sources below and may change, so check them before you go:</p>
+<ul>
+<li><a href="https://www.kaia.sa/LostandFound" rel="noopener">King Abdulaziz International Airport: Lost &amp; Found</a></li>
+<li><a href="https://gaca.gov.sa/web/en-gb/airport/king-abdulaziz-international-airport" rel="noopener">GACA: King Abdulaziz International Airport</a></li>
+<li><a href="https://new.gaca.gov.sa/-/media/Files/PDF/Content--Pages/Know-your-rights-AR.pdf" rel="noopener">GACA: Know your rights (PDF, Arabic)</a></li>
+<li><a href="https://www.arabnews.com/node/1279261" rel="noopener">Arab News: GACA advice on lost luggage at Jeddah airport</a></li>
+<li><a href="https://sar.hhr.sa" rel="noopener">Haramain High Speed Railway: official website</a></li>
+</ul>
+""",
+"faq": [
+("Where is the lost and found at Jeddah airport?", "According to King Abdulaziz International Airport, valuables found without a baggage tag are handed to the Airport Police office in Administration Building 242, and the airport also lists the Customer Service office in the check-in area of Terminal 1."),
+("I lost my phone at Jeddah airport. What should I do?", "Ask the Customer Service office in Terminal 1 or security staff, because electronic devices and other valuables are transferred to the Airport Police office. From another device, use Find My or Find Hub to see the phone's last location and mark it as lost."),
+("My checked bag did not arrive in Jeddah. Do I contact the airport or the airline?", "The airline. A checked bag with a baggage tag is the airline's responsibility, so report it before leaving the baggage reclaim area and keep the reference number."),
+("Does Jeddah airport keep lost food or batteries?", "No. According to the airport, items with an expiry date such as food, and dangerous goods such as lithium batteries, are not kept."),
+("Is Dallati the official lost and found for Jeddah airport?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with King Abdulaziz International Airport or any airline. Contact the airport or your airline through their official channels."),
+],
+},
+{
 "slug": "lost-and-found-management-saudi-arabia",
 "date": "2026-12-01",
 "title": "Lost and Found Management for Venues in Saudi Arabia: A Practical Guide",
