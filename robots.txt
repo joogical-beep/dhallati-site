@@ -1,85 +1,106 @@
 User-agent: Googlebot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Claude-User
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Applebot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: CCBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: DuckAssistBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: YandexBot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Amazonbot
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: cohere-ai
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: MistralAI-User
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 User-agent: *
 Allow: /
 Disallow: /manage/
+Disallow: /rest/
 
 Sitemap: https://dhallati.com/sitemap.xml

@@ -246,8 +246,8 @@ def extras():
          "".join(f"<url><loc>{SITE}{u}</loc>{('<lastmod>'+GUIDE_DATES[u]+'</lastmod>') if u in GUIDE_DATES else ''}<priority>{p}</priority></url>\n" for u,p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
     bots = ["Googlebot","Bingbot","Google-Extended","GPTBot","OAI-SearchBot","ChatGPT-User","PerplexityBot","Perplexity-User","ClaudeBot","Claude-SearchBot","Claude-User","Applebot","Applebot-Extended","CCBot","DuckAssistBot","YandexBot","Amazonbot","Meta-ExternalAgent","cohere-ai","MistralAI-User"]
-    rb = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /manage/\n\n" for b in bots)
-    write("/robots.txt", rb + f"User-agent: *\nAllow: /\nDisallow: /manage/\n\nSitemap: {SITE}/sitemap.xml\n")
+    rb = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /manage/\nDisallow: /rest/\n\n" for b in bots)
+    write("/robots.txt", rb + f"User-agent: *\nAllow: /\nDisallow: /manage/\nDisallow: /rest/\n\nSitemap: {SITE}/sitemap.xml\n")
     enl = "\n".join(f"- [{p['title']}]({SITE}/en/{p['slug']}.html): {p['desc']}" for p in EN_PAGES)
     regs = "\n".join(f"- [المفقودات في {r['name']}]({SITE}/regions/{r['slug']}.html): {r['towns']}. Venues in this region can join now; their found items appear in search once they register." for r in REGIONS)
     gds = "\n".join(f"- [{g['keyword']}]({SITE}/guides/{g['slug']}.html): {g['answer_text']} (Dallati is independent and not affiliated with this place.)" for g in GUIDES)
