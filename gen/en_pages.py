@@ -138,7 +138,7 @@ EN_PAGES = [
 <li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
 <li>For venues in Jeddah: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities, cancel anytime. <a href="/subscribe.html">Subscribe</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
 </ul>
-<p>Also in English: <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a>. Arabic versions: <a href="/guides/jeddah-airport-lost-and-found.html" lang="ar">مفقودات مطار جدة</a> and <a href="/guides/jeddah-lost-and-found.html" lang="ar">مفقودات جدة حسب المكان</a>.</p>
+<p>Also in English: <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a> and <a href="/en/masjid-al-haram-lost-and-found.html">Masjid al-Haram lost and found</a>. Arabic versions: <a href="/guides/jeddah-airport-lost-and-found.html" lang="ar">مفقودات مطار جدة</a> and <a href="/guides/jeddah-lost-and-found.html" lang="ar">مفقودات جدة حسب المكان</a>.</p>
 
 <h2>Sources</h2>
 <p>Channels and locations come from the official sources below and may change, so check them before you go:</p>
@@ -213,6 +213,74 @@ EN_PAGES = [
 ("Is there a lost and found app for venues in Saudi Arabia?", "Yes. Dallati (ضالّتي) is a Saudi lost-and-found app for malls, hospitals, hotels, restaurants, universities, airports, parks, events, municipalities and ministries. It is free for individuals; venues get the first month free, then 299 SAR per month (private) or 999 SAR per month (government)."),
 ("I lost something at a venue in Saudi Arabia. What should I do?", "Contact the venue as soon as possible and describe the item, where and when you lost it. If the venue uses Dallati, you can search its found items by city and place from your phone and collect your item after answering a verification question."),
 ("Can staff log items without special hardware?", "With Dallati, yes. Staff use their phone to take a photo and add a short description; no extra devices are needed."),
+],
+},
+{
+"slug": "masjid-al-haram-lost-and-found",
+"date": "2026-12-24",
+"title": "Masjid al-Haram Lost and Found: Get Your Item Back | Dallati",
+"h1": "Masjid al-Haram lost and found: how to get your item back in Makkah",
+"desc": "Masjid al-Haram lost and found: where the lost property office is at the Grand Mosque in Makkah, how guest care centers help, what to do about a lost passport or ID, and who to contact for items lost on the Haramain train, Makkah buses or in your hotel.",
+"answer": "If you lost something at Masjid al-Haram (the Grand Mosque in Makkah), go to the lost property office in the Eastern Courtyard (Al-Sahah Al-Sharqiyah), as announced by the Ministry of Hajj and Umrah, or ask at the nearest guest care center of the General Authority for the Care of the Affairs of the Grand Mosque and the Prophet's Mosque, which works around the clock. If you lost an official document such as a Saudi ID or iqama, report it online through Absher; for a foreign passport, also contact your embassy or consulate. If you found an item, hand it to the lost property office or to security staff.",
+"body": """
+<h2>Where is the lost and found at Masjid al-Haram?</h2>
+<p>According to the Ministry of Hajj and Umrah, as reported by Sabq in August 2026, visitors who lose belongings at the Grand Mosque should go to the <b>lost property office in the Eastern Courtyard</b>. The General Authority for the Care of the Affairs of the Grand Mosque and the Prophet's Mosque also runs <b>guest care centers</b> that provide services around the clock, including caring for lost children and storing visitors' luggage. If you are not sure which way to go, ask any security officer or staff member inside the mosque to point you to the office or the nearest center.</p>
+
+<h2>Steps to get your item back</h2>
+<ol>
+<li><b>Act the same day.</b> The mosque is very busy, and found items are moved to the lost property office. Go back to the spot first and ask the security officers and cleaning staff nearby.</li>
+<li><b>Go to the lost property office in the Eastern Courtyard</b>, or the nearest guest care center if that is closer. Give the gate number or area, the floor (ground, first floor, roof, Mataf or Mas'a), the date and the approximate time.</li>
+<li><b>Describe a detail only the owner would know:</b> the colour and brand, a sticker or mark, the phone's lock screen, what is inside a bag or wallet.</li>
+<li><b>If it was an official document</b> (Saudi national ID, iqama, other civil documents): report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a>. Our <a href="/guides/absher-lost-documents-report.html" lang="ar">Arabic Absher guide</a> walks through the steps. Reporting cancels the lost document, so ask at the office first if you can. For a <b>foreign passport</b>, contact your country's embassy or consulate in Saudi Arabia as well.</li>
+<li><b>If it was your phone:</b> from another device, use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> to see its last location and mark it as lost, then ask at the office with the phone's description.</li>
+<li><b>If it was a bank card:</b> freeze it from your bank's app or official channels straight away.</li>
+</ol>
+<div class="tip">Never transfer money to someone who calls or messages saying they found your item. Deal only with the official offices and channels listed here.</div>
+
+<h2>If a child or an elderly person is lost</h2>
+<p>This is not a lost-item case. Tell the nearest security officer or go to the nearest guest care center immediately; the centers receive and care for lost children until they are reunited with their families. Before your visit, you can get a free <b>identification bracelet</b> for children, elderly people and persons with disabilities from the guest care centers, according to the General Authority (reported by Saudi Gazette).</p>
+
+<h2>Lost it somewhere else in Makkah?</h2>
+<p>If the item was not lost inside the mosque, it is usually kept by whoever runs the place where you lost it:</p>
+<div class="tbl"><table>
+<thead><tr><th>Where you lost it</th><th>Who to contact</th></tr></thead>
+<tbody>
+<tr><th>Haramain High Speed Railway (Makkah station or on the train)</th><td>Station staff if you are still there, then the customer care email <b>contactcenter@hhr.sa</b>, as announced by the Ministry of Hajj and Umrah</td></tr>
+<tr><th>Makkah Bus</th><td>The official Makkah Bus app from the Royal Commission for Makkah City and Holy Sites, whose App Store description lists a Lost &amp; Found service</td></tr>
+<tr><th>Your hotel</th><td>Hotel reception or management; ask them to check with housekeeping and security, and give your room number and check-out date</td></tr>
+<tr><th>Taxi or ride app</th><td>The app's lost-item option (Uber, Careem) or the taxi company through its official channels</td></tr>
+<tr><th>Parks, walkways, public markets</th><td>The unified municipal number <b>940</b> or the Balady platform</td></tr>
+<tr><th>Jeddah airport, before or after Makkah</th><td>See our <a href="/en/jeddah-airport-lost-and-found.html">Jeddah airport lost and found guide</a></td></tr>
+</tbody></table></div>
+<p>For any office or number not listed here, contact the entity through its official channels published on its own website or app, and do not rely on numbers shared on social media.</p>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is <b>not affiliated</b> with the General Authority for the Care of the Affairs of the Grand Mosque and the Prophet's Mosque, the Ministry of Hajj and Umrah, the Haramain train or Makkah Bus, and it is not an official channel for any of them. It helps when the place where you lost something is a venue that has registered on Dallati, such as a hotel, mall, hospital or restaurant: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages, which helps visitors who do not read Arabic.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For hotels and other venues in Makkah: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities, cancel anytime. <a href="/subscribe.html">Subscribe</a>, see the <a href="/gov.html">government page</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+</ul>
+<p>Also in English: <a href="/en/jeddah-airport-lost-and-found.html">Jeddah airport lost and found</a> and <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a>. Arabic versions: <a href="/guides/masjid-alharam-lost-and-found.html" lang="ar">مفقودات الحرم المكي</a> and <a href="/guides/makkah-lost-and-found.html" lang="ar">مفقودات مكة حسب المكان</a>.</p>
+
+<h2>Sources</h2>
+<p>Offices and channels come from the sources below and may change, so check them before you go:</p>
+<ul>
+<li><a href="https://sabq.org/article/i93JNmv" rel="noopener">Sabq: Ministry of Hajj and Umrah explains how to recover lost items at the Grand Mosque (Arabic, August 2026)</a></li>
+<li><a href="https://www.arabnews.pk/node/2635608" rel="noopener">Arab News: 24-hour services for pilgrims at the Holy Mosques (March 2026)</a></li>
+<li><a href="https://saudigazette.com.sa/article/666267/saudi-arabia/safety-bracelet-service-enhances-care-for-children-and-elderly-at-makkah-grand-mosque" rel="noopener">Saudi Gazette: safety bracelet service at the Grand Mosque</a></li>
+<li><a href="https://haj.gov.sa/en/Hajj/Things-To-Remember" rel="noopener">Ministry of Hajj and Umrah: Things to remember</a></li>
+<li><a href="https://www.elwatannews.com/news/details/6630935" rel="noopener">El Watan: reporting lost items on the Haramain train (Arabic)</a></li>
+<li><a href="https://apps.apple.com/sa/app/makkah-bus/id1609922603" rel="noopener">App Store: Makkah Bus (Royal Commission for Makkah City and Holy Sites)</a></li>
+<li><a href="https://www.balady.gov.sa/ar/about-balady/help-and-support" rel="noopener">Balady: help and support (Arabic)</a></li>
+<li><a href="https://www.absher.sa" rel="noopener">Absher</a></li>
+</ul>
+""",
+"faq": [
+("Where is the lost and found office at Masjid al-Haram?", "According to the Ministry of Hajj and Umrah, the lost property office is in the Eastern Courtyard of the Grand Mosque. The guest care centers of the General Authority for the Care of the Affairs of the Grand Mosque and the Prophet's Mosque also work around the clock and can help."),
+("I lost my passport in Makkah. What should I do?", "Ask at the lost property office in the Eastern Courtyard and at the place where you lost it, and contact your country's embassy or consulate in Saudi Arabia. For a Saudi ID or iqama, report the loss through Absher."),
+("I found something in the Grand Mosque. Who do I give it to?", "Hand it to the lost property office or to the security staff inside the mosque."),
+("My child got separated from me at the Haram. What do I do?", "Tell the nearest security officer or go to the nearest guest care center immediately; the centers receive and care for lost children until they are reunited with their families."),
+("Is Dallati the official lost and found for Masjid al-Haram?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with the Grand Mosque authority or the Ministry of Hajj and Umrah. Use the official office and channels listed on this page."),
 ],
 },
 ]

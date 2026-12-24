@@ -129,6 +129,7 @@ GUIDES = [
 <li>للأطفال: الهيئة توفّر سوارًا تعريفيًا فيه بيانات التواصل مع الأهل.</li>
 <li>صوّر هويتك وجوازك واحفظها في جوالك.</li>
 </ul>
+<p>عندك زائر أو معتمر ما يقرأ عربي؟ نفس الدليل متاح بالإنجليزية: <a href="/en/masjid-al-haram-lost-and-found.html" lang="en">Masjid al-Haram lost and found</a>.</p>
 """,
   "faq": [
    ("وين مكتب المفقودات في الحرم المكي؟", "في الساحة الشرقية حسب وزارة الحج والعمرة، ومراكز العناية بالضيوف تقدم أيضًا خدمة العناية بالمفقودات على مدار الساعة."),
@@ -957,7 +958,7 @@ GUIDES = [
    ("منصة بلدي: المساعدة والدعم", "https://www.balady.gov.sa/ar/about-balady/help-and-support"),
    ("منصة أبشر", "https://www.absher.sa"),
   ],
-  "related": [("/guides/masjid-alharam-lost-and-found.html", "مفقودات الحرم المكي"), ("/guides/haramain-train-lost-and-found.html", "مفقودات قطار الحرمين"), ("/guides/jeddah-airport-lost-and-found.html", "مفقودات مطار جدة"), ("/guides/madinah-lost-and-found.html", "مفقودات المدينة المنورة"), ("/cities/makkah.html", "ضالّتي في مكة المكرمة للمنشآت")],
+  "related": [("/guides/masjid-alharam-lost-and-found.html", "مفقودات الحرم المكي"), ("/guides/haramain-train-lost-and-found.html", "مفقودات قطار الحرمين"), ("/guides/jeddah-airport-lost-and-found.html", "مفقودات مطار جدة"), ("/guides/madinah-lost-and-found.html", "مفقودات المدينة المنورة"), ("/en/masjid-al-haram-lost-and-found.html", "Masjid al-Haram lost and found (English)"), ("/cities/makkah.html", "ضالّتي في مكة المكرمة للمنشآت")],
  },
  {
   "slug": "madinah-lost-and-found",
