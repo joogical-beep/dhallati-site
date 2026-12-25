@@ -280,6 +280,7 @@ GUIDES = [
 <li>صوّر هويتك وجوازك واحفظها في جوالك.</li>
 <li>لو معك أطفال، اكتب رقم تواصلك في جيبهم أو على سوار.</li>
 </ul>
+<p>عندك زائر ما يقرأ عربي؟ نفس الدليل متاح بالإنجليزية: <a href="/en/masjid-nabawi-lost-and-found.html" lang="en">Masjid Nabawi lost and found</a>.</p>
 """,
   "faq": [
    ("وين مكتب المفقودات في الحرم النبوي؟", "خدمة المفقودات تقدمها مراكز العناية بالضيوف في ساحات المسجد النبوي، والمركزان 331 و301 يعملان على مدار الساعة، والمراكز 307 و329 و339 من 8 صباحًا إلى 10 مساءً."),
@@ -1024,7 +1025,7 @@ GUIDES = [
    ("سبق: 940 رقم بلدي موحد بقرار وزاري", "https://sabq.org/article/B5t5R6K"),
    ("منصة أبشر", "https://www.absher.sa"),
   ],
-  "related": [("/guides/masjid-nabawi-lost-and-found.html", "مفقودات الحرم النبوي"), ("/guides/haramain-train-lost-and-found.html", "مفقودات قطار الحرمين"), ("/guides/makkah-lost-and-found.html", "مفقودات مكة"), ("/guides/absher-lost-documents-report.html", "بلاغ مفقودات أبشر")],
+  "related": [("/guides/masjid-nabawi-lost-and-found.html", "مفقودات الحرم النبوي"), ("/guides/haramain-train-lost-and-found.html", "مفقودات قطار الحرمين"), ("/guides/makkah-lost-and-found.html", "مفقودات مكة"), ("/guides/absher-lost-documents-report.html", "بلاغ مفقودات أبشر"), ("/en/masjid-nabawi-lost-and-found.html", "Masjid Nabawi lost and found (English)")],
  },
  {
   "slug": "dammam-lost-and-found",
