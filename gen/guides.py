@@ -976,7 +976,7 @@ GUIDES = [
 <table>
 <tr><th>المكان</th><th>وين تسأل</th></tr>
 <tr><td>المسجد النبوي وساحاته</td><td>أقرب مركز عناية بالضيوف في الساحات؛ المركزان 331 و301 على مدار الساعة. التفاصيل في <a href="/guides/masjid-nabawi-lost-and-found.html">دليل مفقودات الحرم النبوي</a>.</td></tr>
-<tr><td>مطار الأمير محمد بن عبدالعزيز الدولي</td><td>مكتب المفقودات في صالة القدوم الداخلي بجوار مكتب خدمات الأمتعة. هاتف <span class="ltr">+966 14 813 9993</span> وبريد <span class="ltr">lostandfound@tibahairports.com</span>، أو نموذج التسجيل الإلكتروني في موقع المطار. التفاصيل في <a href="/guides/madinah-airport-lost-and-found.html">دليل مفقودات مطار المدينة المنورة</a>.</td></tr>
+<tr><td>مطار الأمير محمد بن عبدالعزيز الدولي</td><td>مكتب المفقودات في صالة القدوم الداخلي بجوار مكتب خدمات الأمتعة. هاتف <span class="ltr">+966 14 813 9993</span> وبريد <span class="ltr">lostandfound@tibahairports.com</span>، أو نموذج التسجيل الإلكتروني في موقع المطار. التفاصيل في <a href="/guides/madinah-airport-lost-and-found.html">دليل مفقودات مطار المدينة المنورة</a> (وبالإنجليزية: <a href="/en/madinah-airport-lost-and-found.html" lang="en">Madinah airport lost and found</a>).</td></tr>
 <tr><td>داخل الطائرة أو حقيبة مفقودة</td><td>شركة الطيران نفسها في مطار الوصول: <a href="/guides/saudia-lost-and-found.html">الخطوط السعودية</a> أو <a href="/guides/flynas-lost-and-found.html">طيران ناس</a> أو <a href="/guides/forgot-phone-on-plane.html">نسيت جوالي في الطائرة</a>.</td></tr>
 <tr><td>قطار الحرمين ومحطة المدينة</td><td>موظفو المحطة إذا كنت فيها، وبعدها البريد <span class="ltr">contactcenter@hhr.sa</span>. التفاصيل في <a href="/guides/haramain-train-lost-and-found.html">دليل مفقودات قطار الحرمين</a>.</td></tr>
 <tr><td>حافلات المدينة</td><td>ما لقينا صفحة رسمية منشورة لمفقودات الحافلات، فتواصل مع الجهة المشغّلة عبر قنواتها الرسمية واذكر رقم الخط ووقت الرحلة.</td></tr>
@@ -1479,7 +1479,7 @@ GUIDES = [
    ("الهيئة العامة للطيران المدني: اعرف حقوقك (PDF)", "https://new.gaca.gov.sa/-/media/Files/PDF/Content--Pages/Know-your-rights-AR.pdf"),
    ("منصة أبشر", "https://www.absher.sa"),
   ],
-  "related": [("/guides/madinah-lost-and-found.html", "مفقودات المدينة المنورة: حسب المكان"), ("/guides/masjid-nabawi-lost-and-found.html", "مفقودات الحرم النبوي"), ("/guides/forgot-phone-on-plane.html", "نسيت جوالي في الطائرة"), ("/blog/airport-lost-and-found.html", "فقدت غرضك في المطار؟ دليل عام"), ("/en/masjid-nabawi-lost-and-found.html", "Masjid Nabawi lost and found (English)")],
+  "related": [("/guides/madinah-lost-and-found.html", "مفقودات المدينة المنورة: حسب المكان"), ("/guides/masjid-nabawi-lost-and-found.html", "مفقودات الحرم النبوي"), ("/guides/forgot-phone-on-plane.html", "نسيت جوالي في الطائرة"), ("/blog/airport-lost-and-found.html", "فقدت غرضك في المطار؟ دليل عام"), ("/en/masjid-nabawi-lost-and-found.html", "Masjid Nabawi lost and found (English)"), ("/en/madinah-airport-lost-and-found.html", "Madinah airport lost and found (English)")],
  },
 ]
 

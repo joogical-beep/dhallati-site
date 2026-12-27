@@ -323,7 +323,7 @@ EN_PAGES = [
 <div class="tbl"><table>
 <thead><tr><th>Where you lost it</th><th>Who to contact</th></tr></thead>
 <tbody>
-<tr><th>Prince Mohammad bin Abdulaziz International Airport</th><td>The Lost &amp; Found office in the Domestic Arrivals Hall, next to the Luggage Services office: <b>+966 14 813 9993</b>, <b>lostandfound@tibahairports.com</b>, or the online form on the <a href="https://www.tibahairports.com/en-EN/airport-services-facilities/page/lost-and-found" rel="noopener">airport's Lost &amp; Found page</a>. Items are kept for one month from registration, under General Authority of Civil Aviation rules. Arabic guide: <a href="/guides/madinah-airport-lost-and-found.html" lang="ar">مفقودات مطار المدينة المنورة</a>.</td></tr>
+<tr><th>Prince Mohammad bin Abdulaziz International Airport</th><td>The Lost &amp; Found office in the Domestic Arrivals Hall, next to the Luggage Services office: <b>+966 14 813 9993</b>, <b>lostandfound@tibahairports.com</b>, or the online form on the <a href="https://www.tibahairports.com/en-EN/airport-services-facilities/page/lost-and-found" rel="noopener">airport's Lost &amp; Found page</a>. Items are kept for one month from registration, under General Authority of Civil Aviation rules. Full guide: <a href="/en/madinah-airport-lost-and-found.html">Madinah airport lost and found</a> (Arabic: <a href="/guides/madinah-airport-lost-and-found.html" lang="ar">مفقودات مطار المدينة المنورة</a>).</td></tr>
 <tr><th>On the plane or a missing checked bag</th><td>Your airline at the arrival airport, before you leave the baggage hall</td></tr>
 <tr><th>Haramain High Speed Railway (Madinah station or on the train)</th><td>Station staff if you are still there, then the customer care email <b>contactcenter@hhr.sa</b>, as announced by the Ministry of Hajj and Umrah</td></tr>
 <tr><th>Your hotel</th><td>Hotel reception or management; ask them to check with housekeeping and security, and give your room number and check-out date</td></tr>
@@ -363,4 +363,80 @@ EN_PAGES = [
 ("Is Dallati the official lost and found for the Prophet's Mosque?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with the Prophet's Mosque authority or the Ministry of Hajj and Umrah. Use the official offices and channels listed on this page."),
 ],
 },
-]
+{
+"slug": "madinah-airport-lost-and-found",
+"date": "2026-12-27",
+"title": "Madinah Airport Lost and Found: Get Your Item Back | Dallati",
+"h1": "Madinah airport lost and found: how to get your item back at Prince Mohammad bin Abdulaziz Airport",
+"desc": "Madinah airport lost and found (Prince Mohammad bin Abdulaziz International Airport, MED): where the office is, its official phone and email, how long items are kept, and when to contact your airline or the airport police instead.",
+"answer": "Madinah airport lost and found is one office for the whole airport. According to Tibah Airports, which runs Prince Mohammad bin Abdulaziz International Airport, items found anywhere in the airport, including security checkpoints and boarding gates, are taken to the <b>Lost &amp; Found office in the Domestic Arrivals Hall, next to the Luggage Services office</b>. Contact it on <b>+966 14 813 9993</b> or <b>lostandfound@tibahairports.com</b>. A checked bag is the airline's responsibility, so report it to your airline before you leave the baggage hall.",
+"body": """
+<h2>Madinah airport lost and found: the official contacts</h2>
+<p>These details come from the Lost &amp; Found and Lost Luggage pages on the official Tibah Airports website:</p>
+<div class="tbl"><table>
+<thead><tr><th>Item</th><th>Details from the airport's website</th></tr></thead>
+<tbody>
+<tr><th>Office</th><td>Lost &amp; Found office, <b>Domestic Arrivals Hall</b>, next to the Luggage Services office</td></tr>
+<tr><th>Phone</th><td><b>+966 14 813 9993</b></td></tr>
+<tr><th>Email</th><td><b>lostandfound@tibahairports.com</b></td></tr>
+<tr><th>What goes there</th><td>Items found in the airport, including security checkpoints, boarding gates and other facilities</td></tr>
+<tr><th>Airport Police</th><td>Office in the Arrival Hall covering the terminal building and the car park: <b>+966 14 825 8117</b></td></tr>
+<tr><th>Checked luggage</th><td>The airline's responsibility after check-in: report it to the airline's lost and damaged luggage unit with your ID and luggage details</td></tr>
+</tbody></table></div>
+<p>When we checked the airport's Lost &amp; Found page on 26 December 2026, it also offered an online form and said items are kept for one month from registration. Contact the office as early as you can.</p>
+
+<h2>Steps to get your item back, by situation</h2>
+<ol>
+<li><b>You are still at the airport:</b> ask the nearest staff member or security officer where you were, then go to the Lost &amp; Found office in the Domestic Arrivals Hall, next to Luggage Services.</li>
+<li><b>You have already left:</b> call <b>+966 14 813 9993</b> or email <b>lostandfound@tibahairports.com</b> with your flight, the exact spot and a description. You can also use the form on the <a href="https://www.tibahairports.com/en-EN/airport-services-facilities/page/lost-and-found" rel="noopener">airport's Lost &amp; Found page</a>.</li>
+<li><b>Lost at a security checkpoint or gate:</b> the airport says these items are also taken to the Lost &amp; Found office. Give the gate number and the time you passed security.</li>
+<li><b>Lost in the car park or a public area:</b> the airport lists the Airport Police office in the Arrival Hall for the terminal and the car park, on <b>+966 14 825 8117</b>.</li>
+<li><b>Your checked bag did not arrive or was damaged:</b> report it to your airline's luggage unit before you leave the baggage reclaim area, with your ID and baggage tag, and keep the report (reference) number.</li>
+<li><b>You left something on the plane:</b> the aircraft is the airline's responsibility. Contact your airline through its official channels as soon as possible, and ask the airport's Lost &amp; Found office too. We have Arabic guides for <a href="/guides/saudia-lost-and-found.html" lang="ar">Saudia</a> and <a href="/guides/flynas-lost-and-found.html" lang="ar">flynas</a>.</li>
+<li><b>You lost a Saudi ID, iqama or passport:</b> ask Lost &amp; Found first. For a Saudi ID or iqama, report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a>; for a foreign passport, contact your embassy or consulate as well.</li>
+<li><b>You lost it after leaving the airport</b> (Haramain train, taxi, ride app, hotel, the Prophet's Mosque): the item is not with the airport. Contact that operator, or see our <a href="/en/masjid-nabawi-lost-and-found.html">Masjid Nabawi lost and found</a> guide.</li>
+</ol>
+
+<h2>If your airline does not resolve it</h2>
+<p>According to the General Authority of Civil Aviation (GACA) "Know your rights" guide, file your complaint with the airline first and keep its reference number. If it is not resolved within 7 days, escalate to GACA with the reference number and a description of what happened, within 60 days of the incident:</p>
+<ul>
+<li>Phone: <b>1929</b></li>
+<li>Email: <b>1929@gaca.gov.sa</b></li>
+</ul>
+
+<h2>Have this ready before you contact them</h2>
+<ul>
+<li>Your flight number and date, whether you were arriving or departing, and whether it was a domestic or international flight.</li>
+<li>The exact spot: security checkpoint, gate number, waiting lounge, café, baggage belt, car park.</li>
+<li>A detail only the owner would know: colour, brand, a sticker, the lock screen, what is inside a bag or wallet, and an earlier photo if you have one.</li>
+<li>Your ID or passport, your boarding pass, and a phone number you can answer. If you lost your phone, give a family member's number.</li>
+<li>If it is your phone: use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> from another device to see its last location and mark it as lost.</li>
+</ul>
+<div class="tip">Never transfer money to someone who calls or messages saying they found your item. Deal only with the official channels of the airport, your airline or GACA.</div>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is <b>not affiliated</b> with Prince Mohammad bin Abdulaziz International Airport, Tibah Airports or any airline, and it is not an official channel for any of them. It helps when the place where you lost something is a venue that has registered on Dallati, such as a hotel, mall, hospital or restaurant: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages, which helps visitors who do not read Arabic.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For venues: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities, cancel anytime. <a href="/subscribe.html">Subscribe</a>, see the <a href="/gov.html">government page</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+<li>Cities in the app today: Riyadh, Jeddah, Makkah, Dammam and Abha. Venues in Madinah can join, and their items appear once they register.</li>
+</ul>
+<p>Also in English: <a href="/en/masjid-nabawi-lost-and-found.html">Masjid Nabawi lost and found</a>, <a href="/en/jeddah-airport-lost-and-found.html">Jeddah airport lost and found</a> and <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a>. Arabic versions: <a href="/guides/madinah-airport-lost-and-found.html" lang="ar">مفقودات مطار المدينة المنورة</a> and <a href="/guides/madinah-lost-and-found.html" lang="ar">مفقودات المدينة المنورة حسب المكان</a>.</p>
+
+<h2>Sources</h2>
+<p>Offices and channels come from the official sources below and may change, so check them before you go:</p>
+<ul>
+<li><a href="https://www.tibahairports.com/en-EN/airport-services-facilities/page/lost-and-found" rel="noopener">Tibah Airports: Lost &amp; Found at Prince Mohammad bin Abdulaziz International Airport</a></li>
+<li><a href="https://tibahairports.com/en-EN/airport-facilities-services/page/lost-luggage" rel="noopener">Tibah Airports: Lost luggage and Airport Police</a></li>
+<li><a href="https://new.gaca.gov.sa/-/media/Files/PDF/Content--Pages/Know-your-rights-AR.pdf" rel="noopener">GACA: Know your rights (PDF, Arabic)</a></li>
+<li><a href="https://www.absher.sa" rel="noopener">Absher</a></li>
+</ul>
+""",
+"faq": [
+("Where is the lost and found at Madinah airport?", "According to Tibah Airports, the Lost & Found office is in the Domestic Arrivals Hall, next to the Luggage Services office. Items found anywhere in the airport, including security checkpoints and gates, are taken there."),
+("What is the Madinah airport lost and found phone number?", "According to the airport's official website: +966 14 813 9993, and the email is lostandfound@tibahairports.com."),
+("How long does Madinah airport keep lost items?", "When we checked the airport's Lost & Found page in December 2026, it said items are kept for one month from registration, so contact the office as early as you can."),
+("My checked bag did not arrive in Madinah. Do I contact the airport or the airline?", "The airline. After check-in, luggage is the airline's responsibility, so report it to the airline's luggage unit before you leave the baggage hall and keep the reference number. If it is not resolved within 7 days, escalate to GACA on 1929."),
+("Is Dallati the official lost and found for Madinah airport?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with Prince Mohammad bin Abdulaziz International Airport, Tibah Airports or any airline. Contact the airport or your airline through their official channels."),
+],
+},]
