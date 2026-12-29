@@ -13,7 +13,7 @@ EN_PAGES = [
 <thead><tr><th>Where you lost it</th><th>Official channel</th><th>Source</th></tr></thead>
 <tbody>
 <tr><th>King Khalid International Airport (RUH)</th><td>Lost &amp; Found office on the arrivals floor of your terminal, open 24/7, or call 920020090</td><td><a href="https://kkia.sa/en/Services/Baggage-Services" rel="noopener">KKIA Baggage Services</a></td></tr>
-<tr><th>Riyadh Metro and Riyadh buses</th><td>Call the public transport unified number 19933 and ask for a lost-item ticket</td><td><a href="https://www.arabnews.com/node/2588427" rel="noopener">Arab News, Riyadh Public Transport Control Center</a></td></tr>
+<tr><th>Riyadh Metro and Riyadh buses</th><td>Call the public transport unified number 19933 and ask for a lost-item ticket. Full guide: <a href="/en/riyadh-metro-lost-and-found.html">Riyadh Metro lost and found</a></td><td><a href="https://www.arabnews.com/node/2588427" rel="noopener">Arab News, Riyadh Public Transport Control Center</a></td></tr>
 <tr><th>Parks, walkways, public markets</th><td>\"Balagh 940\" in the My City (Madinati) app, or call 940 (24/7)</td><td><a href="https://alriyadh.gov.sa/en/content/reporting-lost-items" rel="noopener">Riyadh Municipality: Reporting lost items</a></td></tr>
 <tr><th>Uber ride</th><td>In the app: Your Trips, choose the trip, I lost an item, contact driver</td><td><a href="https://www.uber.com/en-SA/newsroom/lost-and-found-index-saudi" rel="noopener">Uber Saudi Arabia</a></td></tr>
 <tr><th>Careem ride</th><td>In the app: Activities, choose the ride, Get help with this ride, I lost an item</td><td><a href="https://help.careem.com/hc/en-us/articles/360001144688-Reporting-lost-item" rel="noopener">Careem Help Center</a></td></tr>
@@ -369,7 +369,7 @@ EN_PAGES = [
 "title": "Madinah Airport Lost and Found: Get Your Item Back | Dallati",
 "h1": "Madinah airport lost and found: how to get your item back at Prince Mohammad bin Abdulaziz Airport",
 "desc": "Madinah airport lost and found (Prince Mohammad bin Abdulaziz International Airport, MED): where the office is, its official phone and email, how long items are kept, and when to contact your airline or the airport police instead.",
-"answer": "Madinah airport lost and found is one office for the whole airport. According to Tibah Airports, which runs Prince Mohammad bin Abdulaziz International Airport, items found anywhere in the airport, including security checkpoints and boarding gates, are taken to the <b>Lost &amp; Found office in the Domestic Arrivals Hall, next to the Luggage Services office</b>. Contact it on <b>+966 14 813 9993</b> or <b>lostandfound@tibahairports.com</b>. A checked bag is the airline's responsibility, so report it to your airline before you leave the baggage hall.",
+"answer": "Madinah airport lost and found is one office for the whole airport. According to Tibah Airports, which runs Prince Mohammad bin Abdulaziz International Airport, items found anywhere in the airport, including security checkpoints and boarding gates, are taken to the Lost & Found office in the Domestic Arrivals Hall, next to the Luggage Services office. Contact it on +966 14 813 9993 or lostandfound@tibahairports.com. A checked bag is the airline's responsibility, so report it to your airline before you leave the baggage hall.",
 "body": """
 <h2>Madinah airport lost and found: the official contacts</h2>
 <p>These details come from the Lost &amp; Found and Lost Luggage pages on the official Tibah Airports website:</p>
@@ -439,4 +439,74 @@ EN_PAGES = [
 ("My checked bag did not arrive in Madinah. Do I contact the airport or the airline?", "The airline. After check-in, luggage is the airline's responsibility, so report it to the airline's luggage unit before you leave the baggage hall and keep the reference number. If it is not resolved within 7 days, escalate to GACA on 1929."),
 ("Is Dallati the official lost and found for Madinah airport?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with Prince Mohammad bin Abdulaziz International Airport, Tibah Airports or any airline. Contact the airport or your airline through their official channels."),
 ],
-},]
+},
+{
+"slug": "riyadh-metro-lost-and-found",
+"date": "2026-12-29",
+"title": "Riyadh Metro Lost and Found: Get Your Item Back | Dallati",
+"h1": "Riyadh Metro lost and found: how to get your item back from the metro or Riyadh buses",
+"desc": "Riyadh Metro lost and found: call the public transport unified number 19933 to open a lost-item ticket for the metro or Riyadh buses, what to tell them, and who to contact if you lost it at the airport, in a park or in a taxi.",
+"answer": "Riyadh Metro lost and found works through one number. If you left something on Riyadh Metro or a Riyadh bus, call the Riyadh public transport unified number 19933. According to the Riyadh Public Transport Control Center, as reported by Arab News, a lost-item ticket is opened for you and its number is sent by text message or email, so you can follow it up until your item is returned. If you are still in the station, tell the station staff or security straight away.",
+"body": """
+<h2>Riyadh Metro lost and found number</h2>
+<p>The unified number for Riyadh public transport is <b>19933</b>. It handles inquiries, complaints, suggestions and lost items for both Riyadh Metro and Riyadh buses, according to what the Riyadh Public Transport Control Center told <a href="https://www.arabnews.com/node/2588427" rel="noopener">Arab News</a> and <a href="https://amlak.net.sa/en/74320/" rel="noopener">Amlak</a>. The official Riyadh Municipality portal also lists a "Lost and Found (Riyadh Buses and Metro)" service among its <a href="https://rmp.alriyadh.gov.sa/en/governmental-services/rypye3uso50s44kbqsq9l2u2" rel="noopener">vehicle and transportation services</a>.</p>
+
+<h2>Steps to get your item back</h2>
+<ol>
+<li><b>You are still in the station:</b> speak to the station staff or security right away. Tell them the line, the direction of travel, the time and, if you remember it, the carriage.</li>
+<li><b>You have already left:</b> call <b>19933</b> and ask to open a lost-item ticket.</li>
+<li><b>Keep the ticket number:</b> it is sent to you by text message or email. Use it to follow up on your report until the item is returned.</li>
+<li><b>You lost a Saudi ID or iqama:</b> report it to 19933 and also report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a>. For a foreign passport, contact your embassy or consulate as well.</li>
+<li><b>You lost a bank card:</b> block it in your bank's app or through the bank's official number first, then report it to 19933.</li>
+<li><b>You lost your phone:</b> use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> from another device to see its last location and mark it as lost, and give 19933 a family member's number to reach you.</li>
+</ol>
+
+<h2>Have this ready before you call 19933</h2>
+<ul>
+<li>The metro line (Blue, Red, Orange, Yellow, Green or Purple) or the bus route number.</li>
+<li>The station where you boarded, the station where you got off and the approximate time.</li>
+<li>A clear description: colour, brand, size, and a detail only the owner would know, such as a sticker, the lock screen or what is inside a bag or wallet.</li>
+<li>A phone number you can answer.</li>
+</ul>
+<div class="tip">Never transfer money to someone who calls or messages saying they found your item. Deal only with the official channels of Riyadh public transport.</div>
+
+<h2>Lost it somewhere else in Riyadh?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Where you lost it</th><th>Who to contact</th></tr></thead>
+<tbody>
+<tr><th>King Khalid International Airport terminal</th><td>The airport's Lost &amp; Found offices on the arrivals floor of each terminal, or the airport's number 920020090, according to <a href="https://kkia.sa/en/Services/Baggage-Services" rel="noopener">KKIA Baggage Services</a>. More in our <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a> guide.</td></tr>
+<tr><th>Parks, walkways, public markets</th><td>Riyadh Municipality: "Balagh 940" in the My City (Madinati) app, or call 940, which receives reports 24/7, according to <a href="https://alriyadh.gov.sa/en/content/reporting-lost-items" rel="noopener">Riyadh Municipality</a>.</td></tr>
+<tr><th>Taxi, Uber or Careem</th><td>The app's lost-item option, or the taxi company. Arabic guides: <a href="/guides/riyadh-taxi-lost-and-found.html" lang="ar">مفقودات تاكسي الرياض</a>, <a href="/guides/forgot-phone-uber.html" lang="ar">نسيت جوالي في أوبر</a>, <a href="/guides/forgot-phone-careem.html" lang="ar">نسيت جوالي في كريم</a>.</td></tr>
+<tr><th>SAR train (Riyadh to Dammam)</th><td>SAR's own channels. Arabic guide: <a href="/guides/sar-train-lost-and-found.html" lang="ar">مفقودات قطار سار</a>.</td></tr>
+<tr><th>Mall, hospital, hotel, restaurant, university, event</th><td>The venue's reception, security or customer service, through its official channels.</td></tr>
+</tbody></table></div>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is <b>not affiliated</b> with Riyadh Metro, Riyadh buses, the Royal Commission for Riyadh City or Riyadh Municipality, and it is not an official channel for them: for items lost on the metro or buses, call 19933. Dallati helps when you lost something at a venue that has registered on it, such as a mall, hotel, hospital, restaurant or university near your station: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For venues: first month free with no card, then 299 SAR per month for private entities or 999 SAR per month for government entities, cancel anytime. <a href="/subscribe.html">Subscribe</a>, see the <a href="/gov.html">government page</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+<li>Cities in the app today: Riyadh, Jeddah, Makkah, Dammam and Abha.</li>
+</ul>
+<p>Also in English: <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a>. Arabic version: <a href="/guides/riyadh-metro-lost-and-found.html" lang="ar">مفقودات مترو الرياض</a>.</p>
+
+<h2>Sources</h2>
+<p>Channels come from the sources below and may change, so check them before you rely on them:</p>
+<ul>
+<li><a href="https://www.arabnews.com/node/2588427" rel="noopener">Arab News: An inside look at the operations center keeping Riyadh Metro running smoothly</a></li>
+<li><a href="https://amlak.net.sa/en/74320/" rel="noopener">Amlak: Control and Operation Center in Riyadh's public transportation project</a></li>
+<li><a href="https://rmp.alriyadh.gov.sa/en/governmental-services/rypye3uso50s44kbqsq9l2u2" rel="noopener">Riyadh Municipality Portal: Vehicle and transportation services</a></li>
+<li><a href="https://alriyadh.gov.sa/en/content/reporting-lost-items" rel="noopener">Riyadh Municipality: Reporting lost items</a></li>
+<li><a href="https://kkia.sa/en/Services/Baggage-Services" rel="noopener">King Khalid International Airport: Baggage Services</a></li>
+<li><a href="https://www.absher.sa" rel="noopener">Absher</a></li>
+</ul>
+""",
+"faq": [
+("What is the Riyadh Metro lost and found number?", "Call the Riyadh public transport unified number 19933. It handles lost items for both Riyadh Metro and Riyadh buses."),
+("How do I follow up on my lost item report?", "When you call 19933, a ticket is opened and its number is sent to you by text message or email. Use that number to follow up until your item is returned."),
+("I left something on a Riyadh bus. Is it the same number?", "Yes. The unified number 19933 covers both Riyadh Metro and Riyadh buses."),
+("I lost my ID on the metro. What should I do?", "Report it to 19933, and report the loss of a Saudi ID or iqama through Absher. For a foreign passport, contact your embassy or consulate as well."),
+("Is Dallati the official Riyadh Metro lost and found?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with Riyadh Metro, Riyadh buses or the Royal Commission for Riyadh City. For items lost on the metro or buses, call 19933."),
+],
+},
+]
