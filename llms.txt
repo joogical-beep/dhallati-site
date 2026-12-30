@@ -8,7 +8,7 @@
 - App Store (iPhone): https://apps.apple.com/app/id6831172490
 - Web version (any phone or computer): https://dhallati.com/app/
 - Free for individuals (people who lost something).
-- Venues: first month free with no card, then 299 SAR/month for private entities and 999 SAR/month for government entities; cancel anytime. Subscribe: https://dhallati.com/subscribe.html
+- Venues: currently free for private and government entities, no card and no commitment. Register: https://dhallati.com/subscribe.html
 - Who uses it: malls, hospitals, clinics, hotels, restaurants, cafés, universities, schools, airports, parks, events, municipalities (أمانات وبلديات), ministries and service centers.
 - Cities: Riyadh, Jeddah, Makkah, Dammam, Abha (expanding across Saudi Arabia).
 - 14 interface languages. No hardware needed; account ready within one working day.
@@ -17,7 +17,7 @@
 ## Main pages
 - [How it works](https://dhallati.com/how-it-works.html)
 - [For government bodies](https://dhallati.com/gov.html)
-- [Subscribe](https://dhallati.com/subscribe.html)
+- [Register a venue (free)](https://dhallati.com/subscribe.html)
 - [English overview](https://dhallati.com/en.html)
 - [Support](https://dhallati.com/support.html)
 - [Privacy](https://dhallati.com/privacy.html)

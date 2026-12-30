@@ -13,8 +13,8 @@ APP = "https://apps.apple.com/app/id6831172490"
 WEBAPP = "/app/"
 PAY_PRIVATE = "/subscribe.html?plan=private"
 PAY_GOV = "/subscribe.html?plan=gov"
-SUB_PRIVATE = f'<a class="btn" href="{PAY_PRIVATE}">اشترك: جهة خاصة 299 ريال شهريًا</a>'
-SUB_GOV = f'<a class="btn o" href="{PAY_GOV}">اشترك: جهة حكومية 999 ريال شهريًا</a>'
+SUB_PRIVATE = f'<a class="btn" href="{PAY_PRIVATE}">سجّل جهتك مجانًا</a>'
+SUB_GOV = f'<a class="btn o" href="{PAY_GOV}">تسجيل جهة حكومية مجانًا</a>'
 DL = f'<a class="btn" href="{APP}">للآيفون: حمّل من App Store</a><a class="btn o" href="{WEBAPP}">لغير الآيفون: افتح ضالّتي من المتصفح</a>'
 SOCIAL = ["https://www.instagram.com/dhallati.sa/", "https://x.com/dhallati", "https://www.facebook.com/profile.php?id=61596629137000", "https://www.youtube.com/@dhallatiapp"]  # filled after accounts are created
 
@@ -109,14 +109,13 @@ def write(path, text):
 
 def home():
     faq = [("ما هو ضالّتي؟","تطبيق سعودي على iPhone لإدارة المفقودات والموجودات في المولات والمستشفيات والمطاعم والفنادق والجهات الحكومية."),
-           ("كم الاشتراك؟","299 ريال شهريًا للجهات الخاصة، و999 ريال شهريًا للجهات الحكومية، ويمكن الإلغاء في أي وقت."),
+           ("كم الاشتراك؟","ضالّتي مجاني حاليًا للجهات الخاصة والحكومية، بدون بطاقة ولا التزام."),
            ("هل نحتاج أجهزة أو تركيب؟","لا، يكفي جوال iPhone، وكل شيء يتم عن بُعد، ونجهّز حسابكم خلال يوم عمل."),
            ("كيف نضمن أن الغرض يرجع لصاحبه؟","بسؤال تحقق قبل التسليم، والتواصل داخل التطبيق ورقم الموظف مخفي."),
            ("كم لغة يدعم؟","14 لغة لخدمة جميع الزوار.")]
     app = {"@context":"https://schema.org","@type":"MobileApplication","name":"ضالّتي","alternateName":["ضالّتي للمفقودات","ضالتي مفقودات","تطبيق ضالتي","Dallati","Dhallati","Dalati","ضالتي"],
            "operatingSystem":"iOS","applicationCategory":"BusinessApplication","url":SITE,"downloadUrl":APP,
-           "offers":[{"@type":"Offer","price":"299","priceCurrency":"SAR","description":"اشتراك شهري للجهات الخاصة"},
-                     {"@type":"Offer","price":"999","priceCurrency":"SAR","description":"اشتراك شهري للجهات الحكومية"}]}
+           "offers":[{"@type":"Offer","price":"0","priceCurrency":"SAR","description":"مجاني حاليًا للجهات الخاصة والحكومية"}]}
     fq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}
     if SOCIAL: ORG["sameAs"] = SOCIAL
     posts = "".join(f'<li><a href="/blog/{a["slug"]}.html"><b>{html.escape(a["h1"])}</b><span class="soft">{html.escape(a["desc"][:90])}…</span></a></li>' for a in ARTICLES[:6])
@@ -127,14 +126,14 @@ def home():
     t += HL.hero(APP, WEBAPP) + HL.JOURNEY + f"""<main>
 <div class="plans" style="margin-top:36px">
 <div class="p"><h3>للأفراد: ضاع منك شيء؟</h3><p class="soft">مجانًا. ابحث وبلّغ من جوالك.</p><div class="btns">{DL}</div></div>
-<div class="p"><h3>للجهات والمنشآت</h3><p class="soft">اشتراك شهري، ونجهّز حسابكم خلال يوم عمل.</p><div class="btns">{SUB_PRIVATE}{SUB_GOV}</div></div>
+<div class="p"><h3>للجهات والمنشآت</h3><p class="soft">مجاني حاليًا، ونجهّز حسابكم خلال يوم عمل.</p><div class="btns">{SUB_PRIVATE}{SUB_GOV}</div></div>
 </div>
 <h2 id="prices">الأسعار</h2>
-<div class="plans"><div class="p"><h3>الجهات الخاصة</h3><p class="price">299 <span>ريال شهريًا</span></p>
+<div class="plans"><div class="p"><h3>الجهات الخاصة</h3><p class="price">مجانًا <span>حاليًا</span></p>
 <p class="soft">المولات، المستشفيات والعيادات، المطاعم والمقاهي، الفنادق، الشركات، الجامعات والمدارس الخاصة.</p><div class="btns">{SUB_PRIVATE}</div></div>
-<div class="p"><h3>الجهات الحكومية</h3><p class="price">999 <span>ريال شهريًا</span></p>
+<div class="p"><h3>الجهات الحكومية</h3><p class="price">مجانًا <span>حاليًا</span></p>
 <p class="soft">الأمانات والبلديات، الحدائق العامة، المطارات، المستشفيات والجامعات الحكومية، وكل جهة حكومية.</p><div class="btns">{SUB_GOV}</div></div></div>
-<p class="soft">يمكن إلغاء الاشتراك في أي وقت.</p>
+<p class="soft">بدون بطاقة ولا التزام.</p>
 <h2>من المقالات</h2><ul class="posts">{posts}</ul>
 <p><a href="/blog/">كل المقالات</a></p>
 <h2>أسئلة شائعة</h2>{faqh}
@@ -171,12 +170,12 @@ def blog_index():
 
 def gov():
     faq=[("هل يناسب الوزارات والأمانات والبلديات؟","نعم، يناسب الوزارات والهيئات والأمانات والبلديات والحدائق العامة والمطارات ومراكز خدمة المستفيدين."),
-         ("كم اشتراك الجهات الحكومية؟","999 ريال شهريًا للجهة، ويمكن الإلغاء في أي وقت."),
+         ("كم اشتراك الجهات الحكومية؟","ضالّتي مجاني حاليًا للجهات الحكومية، بدون التزام."),
          ("هل يحتاج أجهزة أو ربط أنظمة؟","لا، يعمل على iPhone وكل شيء يتم عن بُعد، والحساب يجهز خلال يوم عمل.")]
     fq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}
     svc={"@context":"https://schema.org","@type":"Service","name":"ضالّتي للجهات الحكومية","provider":ORG,"areaServed":"SA",
          "audience":{"@type":"Audience","audienceType":"الوزارات والهيئات والأمانات والبلديات"},
-         "offers":{"@type":"Offer","price":"999","priceCurrency":"SAR"}}
+         "offers":{"@type":"Offer","price":"0","priceCurrency":"SAR"}}
     faqh="".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faq)
     rel=[a for a in ARTICLES if a["slug"] in ("amanat-baladiyat-lost-and-found","ministries-service-centers-lost-and-found","government-lost-and-found-office")]
     posts="".join(f'<li><a href="/blog/{a["slug"]}.html"><b>{html.escape(a["h1"])}</b></a></li>' for a in rel)
@@ -196,7 +195,7 @@ def gov():
 <ul class="feat"><li>الوزارات والهيئات ومراكز خدمة المستفيدين</li><li>الأمانات والبلديات</li><li>الحدائق العامة والممشى والواجهات البحرية</li><li>المطارات والمستشفيات والجامعات</li></ul>
 <h2>خطوات التعاون</h2>
 <ol class="steps"><li>طلب من النموذج أدناه أو بالبريد الرسمي.</li><li>عرض للجهة وتجهيز الحساب خلال يوم عمل.</li><li>التشغيل: الموظفون يسجّلون من جوالاتهم مباشرة.</li></ol>
-<h2>الاشتراك</h2><div class="plans"><div class="p"><h3>الجهات الحكومية</h3><p class="price">999 <span>ريال شهريًا</span></p><p class="soft">يمكن الإلغاء في أي وقت.</p><div class="btns">{SUB_GOV}</div></div></div>
+<h2>الاشتراك</h2><div class="plans"><div class="p"><h3>الجهات الحكومية</h3><p class="price">مجانًا <span>حاليًا</span></p><p class="soft">بدون التزام.</p><div class="btns">{SUB_GOV}</div></div></div>
 <div class="contact" id="req"><h2 style="margin-top:0">طلب عرض للجهة</h2>
 <p class="soft">اكتب بيانات الجهة، ونرسل لكم العرض ونتواصل خلال يوم عمل. وبعد الإرسال تقدر تنزّل ورقة التعريف بضالّتي.</p>
 <form id="lf" class="lf"><input name="org" required placeholder="اسم الجهة"><input name="sector" placeholder="القطاع (أمانة، وزارة، مستشفى…)">
@@ -238,7 +237,7 @@ def en_page(p):
 <p class="answer">{html.escape(p['answer'])}</p>
 {p['body']}<h2>Frequently asked questions</h2>{faqh}</article></main>
 <footer>Dallati (ضالّتي): lost-and-found app for venues in Saudi Arabia. Contact: info@dhallati.com<br>
-<a href="/en.html">English overview</a> | <a href="https://apps.apple.com/app/id6831172490">App Store</a> | <a href="/app/">Web version</a> | <a href="/subscribe.html">Venue subscription</a> | <a href="/">العربية</a></footer></body></html>""")
+<a href="/en.html">English overview</a> | <a href="https://apps.apple.com/app/id6831172490">App Store</a> | <a href="/app/">Web version</a> | <a href="/subscribe.html">Register your venue (free)</a> | <a href="/">العربية</a></footer></body></html>""")
 
 def extras():
     urls = [("/","1.0"),("/gov.html","0.9"),("/blog/","0.8"),("/en.html","0.6")] + [(u,"0.8") for u in EXTRA] + [(u,"0.7") for u in REGION_PATHS] + [("/guides/","0.8")] + [(u,"0.8") for u,_ in GUIDE_PATHS] + [(f"/blog/{a['slug']}.html","0.7") for a in ARTICLES] + [(f"/en/{p['slug']}.html","0.6") for p in EN_PAGES]
@@ -262,7 +261,7 @@ def extras():
 - App Store (iPhone): https://apps.apple.com/app/id6831172490
 - Web version (any phone or computer): {SITE}/app/
 - Free for individuals (people who lost something).
-- Venues: first month free with no card, then 299 SAR/month for private entities and 999 SAR/month for government entities; cancel anytime. Subscribe: {SITE}/subscribe.html
+- Venues: currently free for private and government entities, no card and no commitment. Register: {SITE}/subscribe.html
 - Who uses it: malls, hospitals, clinics, hotels, restaurants, cafés, universities, schools, airports, parks, events, municipalities (أمانات وبلديات), ministries and service centers.
 - Cities: Riyadh, Jeddah, Makkah, Dammam, Abha (expanding across Saudi Arabia).
 - 14 interface languages. No hardware needed; account ready within one working day.
@@ -271,7 +270,7 @@ def extras():
 ## Main pages
 - [How it works]({SITE}/how-it-works.html)
 - [For government bodies]({SITE}/gov.html)
-- [Subscribe]({SITE}/subscribe.html)
+- [Register a venue (free)]({SITE}/subscribe.html)
 - [English overview]({SITE}/en.html)
 - [Support]({SITE}/support.html)
 - [Privacy]({SITE}/privacy.html)
@@ -294,13 +293,13 @@ def extras():
 <meta name="description" content="Dallati is a Saudi lost-and-found app: venues log found items with a photo, owners search from their phone and collect after a verification question. Free for individuals.">
 <link rel="canonical" href="{SITE}/en.html"><link rel="alternate" hreflang="ar" href="{SITE}/"><link rel="alternate" hreflang="en" href="{SITE}/en.html">
 <meta property="og:image" content="{SITE}/og.jpg"><link rel="icon" href="/favicon.png">
-<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"MobileApplication","name":"Dallati (ضالّتي)","operatingSystem":"iOS, Web","applicationCategory":"BusinessApplication","url":SITE,"inLanguage":["ar","en"],"description":"Lost-and-found management app for venues and government bodies in Saudi Arabia.","installUrl":"https://apps.apple.com/app/id6831172490","offers":[{"@type":"Offer","name":"Individuals","price":"0","priceCurrency":"SAR"},{"@type":"Offer","name":"Private entities (monthly)","price":"299","priceCurrency":"SAR"},{"@type":"Offer","name":"Government entities (monthly)","price":"999","priceCurrency":"SAR"}],"publisher":{"@type":"Organization","name":"Dallati","url":SITE,"email":"info@dhallati.com"}},ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"MobileApplication","name":"Dallati (ضالّتي)","operatingSystem":"iOS, Web","applicationCategory":"BusinessApplication","url":SITE,"inLanguage":["ar","en"],"description":"Lost-and-found management app for venues and government bodies in Saudi Arabia.","installUrl":"https://apps.apple.com/app/id6831172490","offers":[{"@type":"Offer","name":"Individuals","price":"0","priceCurrency":"SAR"},{"@type":"Offer","name":"Venues and government entities","price":"0","priceCurrency":"SAR"}],"publisher":{"@type":"Organization","name":"Dallati","url":SITE,"email":"info@dhallati.com"}},ensure_ascii=False)}</script>
 <style>body{{font:17px/1.6 system-ui,sans-serif;max-width:68ch;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left));background:#2b2620;color:#f3ead8}}a{{color:#f2d98f}}h1{{line-height:1.2}}</style></head><body>
 <h1>Dallati (ضالّتي): lost and found for venues in Saudi Arabia</h1>
 <p>Dallati is a Saudi app that organizes lost-and-found in malls, hospitals, hotels, universities, airports, parks, municipalities and ministries.</p>
 <h2>How it works</h2><ol><li>Staff log a found item with a photo and a short description.</li><li>The owner searches by city and place from their phone.</li><li>The item is handed over after a verification question, and the staff member's number stays hidden.</li></ol>
-<h2>Pricing</h2><ul><li>Individuals: free.</li><li>Venues: first month free, then 299 SAR/month for private entities, 999 SAR/month for government entities. Cancel anytime.</li></ul>
-<p><a href="https://apps.apple.com/app/id6831172490">Download on the App Store</a> · <a href="/app/">Open the web version</a> · <a href="/subscribe.html">Venue subscription</a> · <a href="/">العربية</a></p>
+<h2>Pricing</h2><ul><li>Individuals: free.</li><li>Venues and government entities: currently free, no card and no commitment.</li></ul>
+<p><a href="https://apps.apple.com/app/id6831172490">Download on the App Store</a> · <a href="/app/">Open the web version</a> · <a href="/subscribe.html">Register your venue (free)</a> · <a href="/">العربية</a></p>
 <h2>Guides</h2><ul>{"".join(f'<li><a href="/en/{p["slug"]}.html">{html.escape(p["h1"])}</a></li>' for p in EN_PAGES)}</ul>
 <p>Contact: info@dhallati.com</p></body></html>""")
     write("/CNAME", "dhallati.com\n")

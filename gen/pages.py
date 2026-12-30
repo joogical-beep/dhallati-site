@@ -97,7 +97,7 @@ def build_pages(head, FOOT, ORG, SITE, APP, write, html, DL):
 <p>{CITY_NOTES.get(slug,"")}</p>
 <h2>فقدت غرضًا في {name}؟</h2><ol class="steps"><li>تواصل مع المكان اللي فقدت فيه الغرض بأسرع وقت.</li><li>إذا كان المكان يستخدم ضالّتي، ابحث بوصف الغرض من جوالك.</li><li>جاوب سؤال التحقق واستلم غرضك.</li></ol>
 <p class="soft">فقدان الهوية أو الجواز أو الرخصة: بلّغ عنه عبر أبشر.</p>
-<h2>للمنشآت والجهات في {name}</h2><ul class="feat"><li>تسجيل الموجودات بالصورة خلال ثوانٍ.</li><li>14 لغة للزوار والسياح.</li><li>تواصل آمن ورقم الموظف مخفي.</li><li>299 ريال شهريًا للخاص، 999 ريال شهريًا للحكومي.</li></ul>
+<h2>للمنشآت والجهات في {name}</h2><ul class="feat"><li>تسجيل الموجودات بالصورة خلال ثوانٍ.</li><li>14 لغة للزوار والسياح.</li><li>تواصل آمن ورقم الموظف مخفي.</li><li>مجاني حاليًا للجهات الخاصة والحكومية.</li></ul>
 <h2>أسئلة شائعة</h2>{faqh(cfaq)}"""
         write(path, page_shell(head, FOOT, f"تطبيق مفقودات في {name} | ضالّتي",
             f"البحث عن المفقودات في {name}: ضالّتي ينظم المفقودات في المولات والمستشفيات والفنادق والجهات الحكومية، ويساعد صاحب الغرض يلقاه من جواله.", path, [ORG, faqld(cfaq)], body))
@@ -107,7 +107,7 @@ PK = "pk_live_HfyJvNhYsJAvK3q7XuDheGEUekSBrwiNZcyX4BCd"  # Moyasar publishable k
 
 def build_pay(head, FOOT, ORG, write):
     FN = "https://gtgnekbrkczlszrwwuaz.supabase.co/functions/v1/dallati-subs"
-    body = """<section class="hero" style="padding-bottom:8px"><h1>اشتراك ضالّتي للجهات</h1><p class="lead">جرّب أول شهر مجانًا بدون بطاقة، أو اشترك مباشرة. يمكن الإلغاء في أي وقت.</p></section>
+    body = """<section class="hero" style="padding-bottom:8px"><h1>سجّل جهتك في ضالّتي مجانًا</h1><p class="lead">ضالّتي مجاني حاليًا للجهات الخاصة والحكومية، بدون بطاقة ولا التزام. سجّل بياناتك ونجهّز حسابك خلال يوم عمل.</p></section>
 <link rel="stylesheet" href="https://cdn.moyasar.com/mpf/1.14.0/moyasar.css">
 <style>.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;max-width:520px;margin:18px 0}
 .pick label{display:block;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer}
@@ -119,14 +119,14 @@ def build_pay(head, FOOT, ORG, write):
 #wait{color:#555;text-align:center;padding:18px 0}
 .mode{display:flex;gap:8px;max-width:520px;margin:18px 0 0}.mode button{flex:1;font:inherit;font-weight:700;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--cream);cursor:pointer}.mode button[aria-pressed=true]{border-color:var(--butter);background:var(--butter);color:#1d1a16}
 #trialBtn{max-width:520px;width:100%;margin-top:16px}</style>
-<div class="mode"><button type="button" id="mT" aria-pressed="true">شهر مجاني</button><button type="button" id="mP" aria-pressed="false">اشترك الآن</button></div>
+<div class="mode" hidden><button type="button" id="mT" aria-pressed="true">تسجيل مجاني</button><button type="button" id="mP" aria-pressed="false">اشترك الآن</button></div>
 <div class="pick" role="radiogroup">
-<label><input type="radio" name="plan" value="private" checked><b>جهة خاصة</b><span>299</span> ريال شهريًا</label>
-<label><input type="radio" name="plan" value="gov"><b>جهة حكومية</b><span>999</span> ريال شهريًا</label></div>
+<label><input type="radio" name="plan" value="private" checked><b>جهة خاصة</b><span>مجانًا</span></label>
+<label><input type="radio" name="plan" value="gov"><b>جهة حكومية</b><span>مجانًا</span></label></div>
 <div class="f"><label>اسم الجهة<input id="org" autocomplete="organization"></label>
 <label>البريد الإلكتروني<input id="em" type="email" dir="ltr" autocomplete="email"></label>
 <label>الجوال<input id="ph" type="tel" dir="ltr" autocomplete="tel"></label></div>
-<div id="trialBox"><button class="btn" id="trialBtn" type="button">ابدأ الشهر المجاني</button><p id="tr" class="soft"></p></div>
+<div id="trialBox"><button class="btn" id="trialBtn" type="button">سجّل جهتك مجانًا</button><p id="tr" class="soft"></p></div>
 <div class="card" id="payBox" hidden><p id="wait">اكتب اسم الجهة والبريد والجوال، وتظهر هنا خانة البطاقة.</p><div class="mysr-form"></div></div>
 <p class="soft" id="payNote" hidden>الدفع آمن عبر ميسّر. بعد الدفع نجهّز حساب جهتكم خلال يوم عمل. للإلغاء راسلنا على <span class="ltr">info@dhallati.com</span></p>
 <script src="https://cdn.moyasar.com/mpf/1.14.0/moyasar.js"></script>
@@ -143,18 +143,18 @@ function render(){const k=document.querySelector('input[name=plan]:checked').val
   description:"اشتراك ضالّتي الشهري - "+P[k].n+" - "+org,publishable_api_key:"%PK%",
   callback_url:location.origin+"/thanks.html",methods:["applepay","creditcard"],credit_card:{save_card:true},apple_pay:{country:"SA",label:"ضالّتي",validate_merchant_url:"https://api.moyasar.com/v1/applepay/initiate"},
   metadata:{app:"dallati",plan:k,org:org,email:em,phone:ph}});}
-let mode=q.get("pay")?"pay":"trial";
+let mode="trial";
 function setMode(m){mode=m;$("mT").setAttribute("aria-pressed",m==="trial");$("mP").setAttribute("aria-pressed",m==="pay");$("trialBox").hidden=m!=="trial";$("payBox").hidden=m!=="pay";$("payNote").hidden=m!=="pay";if(m==="pay")render()}
 $("mT").onclick=()=>setMode("trial");$("mP").onclick=()=>setMode("pay");setMode(mode);
 $("trialBtn").onclick=async()=>{const k=document.querySelector('input[name=plan]:checked').value,org=$("org").value.trim(),em=$("em").value.trim(),ph=$("ph").value.trim(),r=$("tr");
  if(org.length<2||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)||ph.replace(/\D/g,"").length<9){r.textContent="اكتب اسم الجهة والبريد والجوال";return}
  r.textContent="جاري الإرسال…";
- try{const x=await fetch("%FN%",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({lead:{org:org,email:em,phone:ph,sector:"شهر مجاني - "+P[k].n}})});const j=await x.json();if(!j.ok)throw 0;
- $("trialBtn").hidden=true;r.innerHTML='تم تسجيل الشهر المجاني. أنشئ حساب جهتك الآن من <a href="/app/">هنا</a>، ونفعّله خلال يوم عمل.'}catch(_){r.textContent="ما وصل الطلب، راسلونا على info@dhallati.com"}};
+ try{const x=await fetch("%FN%",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({lead:{org:org,email:em,phone:ph,sector:"تسجيل مجاني - "+P[k].n}})});const j=await x.json();if(!j.ok)throw 0;
+ $("trialBtn").hidden=true;r.innerHTML='تم تسجيل جهتك. أنشئ حساب جهتك الآن من <a href="/app/">هنا</a>، ونفعّله خلال يوم عمل.'}catch(_){r.textContent="ما وصل الطلب، راسلونا على info@dhallati.com"}};
 document.querySelectorAll("input").forEach(i=>i.addEventListener("input",()=>{if(mode!=="pay")return;clearTimeout(t);t=setTimeout(render,500)}));
 document.querySelectorAll('input[name=plan]').forEach(i=>i.addEventListener("change",render));
 </script>""".replace("%PK%", PK).replace("%FN%", FN)
-    write("/subscribe.html", head("اشتراك ضالّتي للجهات | الدفع", "جرّب ضالّتي لإدارة المفقودات في جهتك شهرًا مجانًا بدون بطاقة، ثم 299 ريال شهريًا للجهات الخاصة و999 ريال للحكومية.", "/subscribe.html", [ORG]) + f"<main>{body}</main>" + FOOT)
+    write("/subscribe.html", head("سجّل جهتك في ضالّتي مجانًا", "ضالّتي لإدارة المفقودات مجاني حاليًا للجهات الخاصة والحكومية، بدون بطاقة ولا التزام. سجّل جهتك ونجهّز حسابك خلال يوم عمل.", "/subscribe.html", [ORG]) + f"<main>{body}</main>" + FOOT)
     body = """<section class="hero"><h1 id="h">جاري التأكد من الدفع…</h1><p class="lead" id="m"></p></section>
 <div class="btns"><a class="btn" href="/">الرئيسية</a><a class="btn o" href="/support.html">الدعم</a></div>
 <script>const q=new URLSearchParams(location.search),id=q.get("id");const h=document.getElementById("h"),m=document.getElementById("m");
