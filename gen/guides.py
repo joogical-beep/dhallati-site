@@ -1690,7 +1690,7 @@ GUIDES = [
    ("عاجل: خطوات وشروط إصدار بدل إقامة مفقودة (مايو 2023)", "https://ajel.sa/thehour/2rdmzaog90"),
    ("Saudi Gazette: الإبلاغ عن فقدان الجواز عبر أبشر والإقامة عبر مقيم (فبراير 2024)", "https://saudigazette.com.sa/article/640267"),
   ],
-  "related": [("/guides/lost-passport-saudi.html", "ضاع جوازي وش اسوي"), ("/guides/absher-lost-documents-report.html", "بلاغ مفقودات أبشر"), ("/blog/lost-wallet-what-to-do.html", "ضاعت محفظتك؟ وش تسوي"), ("/guides/lost-bank-card-what-to-do.html", "ضاعت بطاقة الصراف")],
+  "related": [("/guides/lost-passport-saudi.html", "ضاع جوازي وش اسوي"), ("/guides/absher-lost-documents-report.html", "بلاغ مفقودات أبشر"), ("/blog/lost-wallet-what-to-do.html", "ضاعت محفظتك؟ وش تسوي"), ("/guides/lost-bank-card-what-to-do.html", "ضاعت بطاقة الصراف"), ("/en/lost-iqama-saudi-arabia.html", "Lost iqama in Saudi Arabia (English)")],
  },
 ]
 

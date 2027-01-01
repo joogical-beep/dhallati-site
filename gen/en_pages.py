@@ -393,7 +393,7 @@ EN_PAGES = [
 <li><b>Lost in the car park or a public area:</b> the airport lists the Airport Police office in the Arrival Hall for the terminal and the car park, on <b>+966 14 825 8117</b>.</li>
 <li><b>Your checked bag did not arrive or was damaged:</b> report it to your airline's luggage unit before you leave the baggage reclaim area, with your ID and baggage tag, and keep the report (reference) number.</li>
 <li><b>You left something on the plane:</b> the aircraft is the airline's responsibility. Contact your airline through its official channels as soon as possible, and ask the airport's Lost &amp; Found office too. We have Arabic guides for <a href="/guides/saudia-lost-and-found.html" lang="ar">Saudia</a> and <a href="/guides/flynas-lost-and-found.html" lang="ar">flynas</a>.</li>
-<li><b>You lost a Saudi ID, iqama or passport:</b> ask Lost &amp; Found first. For a Saudi ID or iqama, report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a>; for a foreign passport, contact your embassy or consulate as well.</li>
+<li><b>You lost a Saudi ID, iqama or passport:</b> ask Lost &amp; Found first. For a Saudi ID or iqama, report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a> (see <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>); for a foreign passport, contact your embassy or consulate as well.</li>
 <li><b>You lost it after leaving the airport</b> (Haramain train, taxi, ride app, hotel, the Prophet's Mosque): the item is not with the airport. Contact that operator, or see our <a href="/en/masjid-nabawi-lost-and-found.html">Masjid Nabawi lost and found</a> guide.</li>
 </ol>
 
@@ -456,7 +456,7 @@ EN_PAGES = [
 <li><b>You are still in the station:</b> speak to the station staff or security right away. Tell them the line, the direction of travel, the time and, if you remember it, the carriage.</li>
 <li><b>You have already left:</b> call <b>19933</b> and ask to open a lost-item ticket.</li>
 <li><b>Keep the ticket number:</b> it is sent to you by text message or email. Use it to follow up on your report until the item is returned.</li>
-<li><b>You lost a Saudi ID or iqama:</b> report it to 19933 and also report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a>. For a foreign passport, contact your embassy or consulate as well.</li>
+<li><b>You lost a Saudi ID or iqama:</b> report it to 19933 and also report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a> (see <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>). For a foreign passport, contact your embassy or consulate as well.</li>
 <li><b>You lost a bank card:</b> block it in your bank's app or through the bank's official number first, then report it to 19933.</li>
 <li><b>You lost your phone:</b> use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> from another device to see its last location and mark it as lost, and give 19933 a family member's number to reach you.</li>
 </ol>
@@ -507,6 +507,87 @@ EN_PAGES = [
 ("I left something on a Riyadh bus. Is it the same number?", "Yes. The unified number 19933 covers both Riyadh Metro and Riyadh buses."),
 ("I lost my ID on the metro. What should I do?", "Report it to 19933, and report the loss of a Saudi ID or iqama through Absher. For a foreign passport, contact your embassy or consulate as well."),
 ("Is Dallati the official Riyadh Metro lost and found?", "No. Dallati (ضالّتي) is an independent app and is not affiliated with Riyadh Metro, Riyadh buses or the Royal Commission for Riyadh City. For items lost on the metro or buses, call 19933."),
+],
+},
+{
+"slug": "lost-iqama-saudi-arabia",
+"date": "2027-01-01",
+"title": "Lost Iqama in Saudi Arabia: What to Do Next | Dallati",
+"h1": "Lost iqama in Saudi Arabia: what to do, how to report it and how to get a replacement",
+"desc": "Lost iqama in Saudi Arabia? Check the last place you used it, then report the loss: your employer through Muqeem, or the Absher service for reporting a lost resident ID. Then apply for a replacement at Jawazat.",
+"answer": "If you lost your iqama (resident ID) in Saudi Arabia, first check the last place you used it and ask the staff there. If it does not turn up, report the loss quickly. According to the General Directorate of Passports (Jawazat), employers can report a lost iqama for their workers through the Muqeem platform, and Absher includes a service for reporting a lost resident ID. Once the loss is reported, the old iqama can no longer be used, even if you find it, and the replacement is issued through Jawazat.",
+"body": """
+<h2>Before you report: check the last places you used it</h2>
+<p>An iqama is a small card and is easy to leave at a counter or drop with a wallet. Ask at these places first, but do not wait too long before reporting it:</p>
+<ul>
+<li><b>Where someone asked for your ID:</b> a bank, hospital or clinic, hotel reception or a service office. Ask reception or security.</li>
+<li><b>Airports:</b> security checkpoints, check-in counters and gates. See <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a> (King Khalid International Airport), <a href="/en/jeddah-airport-lost-and-found.html">Jeddah airport lost and found</a> and <a href="/en/madinah-airport-lost-and-found.html">Madinah airport lost and found</a>.</li>
+<li><b>Metro, trains and buses:</b> see <a href="/en/riyadh-metro-lost-and-found.html">Riyadh Metro lost and found</a>, or the Arabic guides for the <a href="/guides/haramain-train-lost-and-found.html" lang="ar">Haramain train</a> and <a href="/guides/sar-train-lost-and-found.html" lang="ar">SAR train</a>.</li>
+<li><b>Taxi, Uber or Careem:</b> use the app's lost-item option for your last trip. Arabic guides: <a href="/guides/forgot-phone-uber.html" lang="ar">Uber</a>, <a href="/guides/forgot-phone-careem.html" lang="ar">Careem</a>, <a href="/guides/riyadh-taxi-lost-and-found.html" lang="ar">Riyadh taxis</a>.</li>
+<li><b>With your whole wallet:</b> block your bank cards first in your bank's app or through the bank's official number.</li>
+</ul>
+
+<h2>Step 1: report the lost iqama</h2>
+<ol>
+<li><b>If you work for a company:</b> tell your employer or HR. According to Jawazat, as reported by <a href="https://ajel.sa/thehour/9h0ynxu4ip" rel="noopener">Ajel</a> (May 2024), the Muqeem platform lets establishments report a lost iqama for the residents who work for them: the company user searches by iqama number, opens the resident's file, then chooses the Jawazat services and the loss report. <a href="https://propakistani.pk/2026/08/05/lost-iqama-reporting-goes-digital-in-saudi-arabia/" rel="noopener">ProPakistani</a> (August 2026) also describes reporting a lost iqama online through Muqeem and tracking it there.</li>
+<li><b>Through Absher:</b> Absher includes a service for reporting a lost resident ID («الإبلاغ عن فقدان هوية مقيم»). In August 2026 Jawazat listed it among the Absher services you can delegate to another person by electronic authorization, according to <a href="https://www.okaz.com.sa/variety/na/2262455" rel="noopener">Okaz</a>. Log in to <a href="https://www.absher.sa" rel="noopener">Absher</a> (yours, your family head's or your employer's) and check which service is available to you.</li>
+<li><b>Dependants and domestic workers:</b> the resident family head or the employer follows up, because Jawazat asks them for a letter when the replacement is requested (see below).</li>
+<li><b>Keep proof of the report:</b> you will need it to follow up and for anyone who asks you to prove the loss.</li>
+</ol>
+<div class="tip">Important: according to Jawazat (via Ajel, May 2024), once a lost iqama is reported electronically the report <b>cannot be cancelled</b> and the lost iqama cannot be used again, even if you find it. Report only when you are sure it is lost.</div>
+
+<h2>Step 2: get a replacement iqama</h2>
+<p>Jawazat said the new iqama is issued by visiting the nearest Jawazat office (Ajel, May 2024). The requirements published by <a href="https://ajel.sa/thehour/dy3y697lgo" rel="noopener">Ajel</a> (December 2023) and <a href="https://ajel.sa/thehour/2rdmzaog90" rel="noopener">Ajel</a> (May 2023) usually include:</p>
+<ul>
+<li>A letter from the employer or the resident family head to the director of the Jawazat office, explaining where and how the iqama was lost.</li>
+<li>A valid passport, and a copy of the lost iqama if you have one.</li>
+<li>The loss and issuance forms filled in from the passport data, with the issuance form signed and stamped by the employer.</li>
+<li>Two recent colour photos (4×6) and confirmation that your fingerprints are registered.</li>
+<li>Payment of the fees and any fine through SADAD.</li>
+</ul>
+
+<h2>How much is the fine for a lost iqama?</h2>
+<p>According to Jawazat, as reported by Okaz and <a href="https://gulfnews.com/amp/world/gulf/saudi/saudi-arabia-sr500-for-replacement-of-lost-residence-permit-1.90827534" rel="noopener">Gulf News</a> (September 2022), there is a SR1,000 fine for losing the iqama, plus a SR500 replacement fee when one year or less is left on it. These amounts are dated and may change, so rely on the amount shown to you in Absher or Muqeem before you pay.</p>
+
+<h2>Lost your passport too?</h2>
+<p>Your passport is a separate document with its own report. Report a lost or stolen resident's passport through Absher and contact your country's embassy or consulate for a new one, according to <a href="https://saudigazette.com.sa/article/640267" rel="noopener">Saudi Gazette</a> (February 2024). Arabic guide: <a href="/guides/lost-passport-saudi.html" lang="ar">ضاع جوازي وش اسوي</a>.</p>
+
+<h2>Have this ready</h2>
+<ul>
+<li>Your iqama number (a photo of the card on your phone helps a lot).</li>
+<li>When and where you noticed it was missing, and the last place you used it.</li>
+<li>Your employer's or family head's details, and your passport number.</li>
+</ul>
+<div class="tip">Never send money to someone who calls or messages saying they found your iqama. Deal only with official channels: Absher, Muqeem, Jawazat and the place where you lost it.</div>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is <b>not affiliated</b> with Jawazat, Absher or Muqeem, and it is not a way to report a lost iqama: the official report is made only through those channels. Dallati helps when you lost something at a venue that has registered on it, such as a mall, hotel, hospital, restaurant or university: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For venues: currently free for private and government entities, with no card and no commitment. <a href="/subscribe.html">Register your venue</a>, see the <a href="/gov.html">government page</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+<li>Cities in the app today: Riyadh, Jeddah, Makkah, Dammam and Abha.</li>
+</ul>
+<p>Arabic version: <a href="/guides/lost-iqama-saudi.html" lang="ar">ضاعت الإقامة وش اسوي</a>. See also <a href="/guides/absher-lost-documents-report.html" lang="ar">بلاغ مفقودات أبشر</a>.</p>
+
+<h2>Sources</h2>
+<p>Procedures and amounts come from the sources below and may change, so check Absher, Muqeem or Jawazat before you rely on them:</p>
+<ul>
+<li><a href="https://ajel.sa/thehour/9h0ynxu4ip" rel="noopener">Ajel: Jawazat explains how to report a lost iqama through Muqeem (May 2024, Arabic)</a></li>
+<li><a href="https://www.okaz.com.sa/variety/na/2262455" rel="noopener">Okaz: Absher services available by electronic authorization, including reporting a lost resident ID (August 2026, Arabic)</a></li>
+<li><a href="https://propakistani.pk/2026/08/05/lost-iqama-reporting-goes-digital-in-saudi-arabia/" rel="noopener">ProPakistani: Lost Iqama reporting goes digital in Saudi Arabia (August 2026)</a></li>
+<li><a href="https://ajel.sa/thehour/dy3y697lgo" rel="noopener">Ajel: Jawazat requirements for a replacement iqama for domestic workers (December 2023, Arabic)</a></li>
+<li><a href="https://ajel.sa/thehour/2rdmzaog90" rel="noopener">Ajel: Steps and conditions for a replacement iqama (May 2023, Arabic)</a></li>
+<li><a href="https://gulfnews.com/amp/world/gulf/saudi/saudi-arabia-sr500-for-replacement-of-lost-residence-permit-1.90827534" rel="noopener">Gulf News: SR500 for replacement of lost residence permit (September 2022)</a></li>
+<li><a href="https://saudigazette.com.sa/article/640267" rel="noopener">Saudi Gazette: reporting a lost passport on Absher and a lost iqama on Muqeem (February 2024)</a></li>
+</ul>
+""",
+"faq": [
+("Who reports a lost iqama?", "According to Jawazat, employers can report a lost iqama for their workers through Muqeem. Absher also includes a service for reporting a lost resident ID, and it can be delegated to another person by electronic authorization."),
+("I reported my iqama lost and then found it. Can I still use it?", "No. According to Jawazat, an electronic loss report cannot be cancelled and the lost iqama cannot be used again. You need to complete the replacement."),
+("How do I get a replacement iqama?", "Visit the nearest Jawazat office with a letter from your employer or family head, a valid passport, the loss and issuance forms, two 4×6 photos and registered fingerprints, and pay the fees and any fine through SADAD."),
+("What is the fine for losing an iqama?", "Gulf News, citing Jawazat via Okaz in 2022, reported a SR1,000 fine plus a SR500 replacement fee when one year or less is left on the iqama. Amounts may change, so check Absher or Muqeem before paying."),
+("My domestic worker lost her iqama. What should I do?", "As the employer or family head, you follow up the report and the replacement, and write a letter to the Jawazat office director explaining where and how it was lost, with the worker's valid passport."),
+("Is Dallati connected to Jawazat, Absher or Muqeem?", "No. Dallati (ضالّتي) is an independent app. The official report is made only through Absher, Muqeem or Jawazat. Dallati helps if your iqama was left at a venue registered on it and its staff logged it."),
 ],
 },
 ]
