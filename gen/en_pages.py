@@ -393,7 +393,7 @@ EN_PAGES = [
 <li><b>Lost in the car park or a public area:</b> the airport lists the Airport Police office in the Arrival Hall for the terminal and the car park, on <b>+966 14 825 8117</b>.</li>
 <li><b>Your checked bag did not arrive or was damaged:</b> report it to your airline's luggage unit before you leave the baggage reclaim area, with your ID and baggage tag, and keep the report (reference) number.</li>
 <li><b>You left something on the plane:</b> the aircraft is the airline's responsibility. Contact your airline through its official channels as soon as possible, and ask the airport's Lost &amp; Found office too. We have Arabic guides for <a href="/guides/saudia-lost-and-found.html" lang="ar">Saudia</a> and <a href="/guides/flynas-lost-and-found.html" lang="ar">flynas</a>.</li>
-<li><b>You lost a Saudi ID, iqama or passport:</b> ask Lost &amp; Found first. For a Saudi ID or iqama, report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a> (see <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>); for a foreign passport, contact your embassy or consulate as well.</li>
+<li><b>You lost a Saudi ID, iqama or passport:</b> ask Lost &amp; Found first. For a Saudi ID or iqama, report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a> (see <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>); for a foreign passport, see <a href="/en/lost-passport-saudi-arabia.html">Lost passport in Saudi Arabia</a>.</li>
 <li><b>You lost it after leaving the airport</b> (Haramain train, taxi, ride app, hotel, the Prophet's Mosque): the item is not with the airport. Contact that operator, or see our <a href="/en/masjid-nabawi-lost-and-found.html">Masjid Nabawi lost and found</a> guide.</li>
 </ol>
 
@@ -456,7 +456,7 @@ EN_PAGES = [
 <li><b>You are still in the station:</b> speak to the station staff or security right away. Tell them the line, the direction of travel, the time and, if you remember it, the carriage.</li>
 <li><b>You have already left:</b> call <b>19933</b> and ask to open a lost-item ticket.</li>
 <li><b>Keep the ticket number:</b> it is sent to you by text message or email. Use it to follow up on your report until the item is returned.</li>
-<li><b>You lost a Saudi ID or iqama:</b> report it to 19933 and also report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a> (see <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>). For a foreign passport, contact your embassy or consulate as well.</li>
+<li><b>You lost a Saudi ID or iqama:</b> report it to 19933 and also report the loss through <a href="https://www.absher.sa" rel="noopener">Absher</a> (see <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>). For a foreign passport, see <a href="/en/lost-passport-saudi-arabia.html">Lost passport in Saudi Arabia</a>.</li>
 <li><b>You lost a bank card:</b> block it in your bank's app or through the bank's official number first, then report it to 19933.</li>
 <li><b>You lost your phone:</b> use <a href="https://support.apple.com/101593" rel="noopener">Find My (Apple)</a> or <a href="https://support.google.com/android/answer/3265955" rel="noopener">Find Hub (Google)</a> from another device to see its last location and mark it as lost, and give 19933 a family member's number to reach you.</li>
 </ol>
@@ -550,7 +550,7 @@ EN_PAGES = [
 <p>According to Jawazat, as reported by Okaz and <a href="https://gulfnews.com/amp/world/gulf/saudi/saudi-arabia-sr500-for-replacement-of-lost-residence-permit-1.90827534" rel="noopener">Gulf News</a> (September 2022), there is a SR1,000 fine for losing the iqama, plus a SR500 replacement fee when one year or less is left on it. These amounts are dated and may change, so rely on the amount shown to you in Absher or Muqeem before you pay.</p>
 
 <h2>Lost your passport too?</h2>
-<p>Your passport is a separate document with its own report. Report a lost or stolen resident's passport through Absher and contact your country's embassy or consulate for a new one, according to <a href="https://saudigazette.com.sa/article/640267" rel="noopener">Saudi Gazette</a> (February 2024). Arabic guide: <a href="/guides/lost-passport-saudi.html" lang="ar">ضاع جوازي وش اسوي</a>.</p>
+<p>Your passport is a separate document with its own report. Report a lost or stolen resident's passport through Absher and contact your country's embassy or consulate for a new one, according to <a href="https://saudigazette.com.sa/article/640267" rel="noopener">Saudi Gazette</a> (February 2024). Full guide: <a href="/en/lost-passport-saudi-arabia.html">Lost passport in Saudi Arabia</a>. Arabic guide: <a href="/guides/lost-passport-saudi.html" lang="ar">ضاع جوازي وش اسوي</a>.</p>
 
 <h2>Have this ready</h2>
 <ul>
@@ -588,6 +588,82 @@ EN_PAGES = [
 ("What is the fine for losing an iqama?", "Gulf News, citing Jawazat via Okaz in 2022, reported a SR1,000 fine plus a SR500 replacement fee when one year or less is left on the iqama. Amounts may change, so check Absher or Muqeem before paying."),
 ("My domestic worker lost her iqama. What should I do?", "As the employer or family head, you follow up the report and the replacement, and write a letter to the Jawazat office director explaining where and how it was lost, with the worker's valid passport."),
 ("Is Dallati connected to Jawazat, Absher or Muqeem?", "No. Dallati (ضالّتي) is an independent app. The official report is made only through Absher, Muqeem or Jawazat. Dallati helps if your iqama was left at a venue registered on it and its staff logged it."),
+],
+},
+{
+"slug": "lost-passport-saudi-arabia",
+"date": "2027-01-02",
+"title": "Lost Passport in Saudi Arabia: What to Do Next | Dallati",
+"h1": "Lost passport in Saudi Arabia: what to do as a resident or a visitor",
+"desc": "Lost passport in Saudi Arabia? Check the last place you used it, report the loss (Absher for residents, the police for visitors), get a new passport or emergency travel document from your embassy, then update Jawazat.",
+"answer": "If you lost your passport in Saudi Arabia, first check the last place you showed it (hotel, airport, bank, taxi) and ask the staff there. If it does not turn up, report the loss: residents can report a lost or stolen passport through Absher, and embassies also ask for a written police report. Then contact your country's embassy or consulate for a new passport or an emergency travel document. Residents must then update their passport details with Jawazat, and when the old passport was lost this is done in person, not online.",
+"body": """
+<h2>Before you report: check the last places you used it</h2>
+<p>A passport is usually left where someone asked to see it. Ask at these places first, the same day if you can:</p>
+<ul>
+<li><b>Hotel reception:</b> many hotels copy or hold the passport at check-in. Ask the front desk and security.</li>
+<li><b>Airports:</b> check-in counters, passport control, security checkpoints and gates. See <a href="/en/lost-and-found-riyadh.html">Lost and found in Riyadh</a> (King Khalid International Airport), <a href="/en/jeddah-airport-lost-and-found.html">Jeddah airport lost and found</a> and <a href="/en/madinah-airport-lost-and-found.html">Madinah airport lost and found</a>. If you left it on the plane, contact your airline through its official channels too.</li>
+<li><b>Makkah and Madinah:</b> see <a href="/en/masjid-al-haram-lost-and-found.html">Masjid al-Haram lost and found</a> and <a href="/en/masjid-nabawi-lost-and-found.html">Masjid Nabawi lost and found</a>.</li>
+<li><b>Metro, trains and buses:</b> see <a href="/en/riyadh-metro-lost-and-found.html">Riyadh Metro lost and found</a>, or the Arabic guides for the <a href="/guides/haramain-train-lost-and-found.html" lang="ar">Haramain train</a> and <a href="/guides/sar-train-lost-and-found.html" lang="ar">SAR train</a>.</li>
+<li><b>Taxi, Uber or Careem:</b> use the app's lost-item option for your last trip. Arabic guides: <a href="/guides/forgot-phone-uber.html" lang="ar">Uber</a>, <a href="/guides/forgot-phone-careem.html" lang="ar">Careem</a>, <a href="/guides/riyadh-taxi-lost-and-found.html" lang="ar">Riyadh taxis</a>.</li>
+<li><b>Banks, exchange offices, hospitals and service offices:</b> ask at the counter where you showed it.</li>
+</ul>
+
+<h2>If you live in Saudi Arabia (iqama holder)</h2>
+<ol>
+<li><b>Tell your employer or sponsor.</b> The Irish Embassy in Riyadh, for example, tells residents to report the loss to their sponsor, who should help them report it to the police, and to get a written police confirmation (<a href="https://dfa.ie/irish-embassy/saudi-arabia/passports/top-passport-questions/lost-or-stolen-passports" rel="noopener">Irish Embassy, Saudi Arabia</a>).</li>
+<li><b>Report the loss through Absher.</b> Absher has a service for reporting the loss or theft of a passport to Jawazat (General Directorate of Passports), according to <a href="https://saudigazette.com.sa/article/640267" rel="noopener">Saudi Gazette</a> (February 2024). Log in to <a href="https://www.absher.sa" rel="noopener">Absher</a> and check which service is available to you.</li>
+<li><b>Apply to your embassy for a new passport.</b> Follow your embassy's own list of documents. Many ask for the police report, photos and proof of identity and residency.</li>
+<li><b>Update your passport details with Jawazat.</b> Expats can usually update passport information online through the employer's Absher account (My Services, Passports, Resident Identity Services), according to <a href="https://cdn.saudigazette.com.sa/article/650800/SAUDI-ARABIA/Expatriates-passport-information-can-be-updated-through-Absher-for-a-fee-of-SR69" rel="noopener">Saudi Gazette</a> (April 2025). But the same report says the online service is <b>not available when the old passport was lost</b>: that case needs a personal visit to Jawazat.</li>
+</ol>
+<div class="tip">Planning to travel soon? According to <a href="https://gulfnews.com/world/gulf/saudi/lost-passport-residency-permit-or-digital-document-saudi-arabia-introduces-more-e-services-for-expats-and-visitors-1.100908210" rel="noopener">Gulf News</a> (February 2024), a passport must be valid for at least 90 days to issue an exit/re-entry visa and at least 60 days for a final exit visa. Leave time for the new passport and the Jawazat update before you book.</div>
+
+<h2>If you are visiting (tourist, Umrah or business visa)</h2>
+<ol>
+<li><b>Report it to the police and get written confirmation.</b> The Irish Embassy advises visitors to report a lost or stolen passport to the nearest police station and get a written confirmation (<a href="https://dfa.ie/irish-embassy/saudi-arabia/passports/top-passport-questions/lost-or-stolen-passports" rel="noopener">Irish Embassy, Saudi Arabia</a>).</li>
+<li><b>Contact your embassy or consulate</b> for an emergency travel document. Embassies usually ask for the police report, passport photos, proof of your flight home and proof of identity. The Dutch Embassy in Riyadh, for example, also asks for a photo or scan of the lost passport if you have one (<a href="https://www.netherlandsworldwide.nl/passport-id-card/emergency-document/apply-saudi-arabia" rel="noopener">Netherlands Worldwide</a>).</li>
+<li><b>Tell your hotel, tour operator or Umrah company.</b> They hold your booking and visa details and can help you follow up.</li>
+<li><b>Check with your airline before you fly</b>, and allow for embassy office hours: the Irish Embassy notes its emergency service is mostly unavailable outside office hours, so you may need to change your flight.</li>
+</ol>
+
+<h2>Are you a Saudi citizen?</h2>
+<p>A Saudi passport has its own report in Absher and its own replacement steps. See the Arabic guide <a href="/guides/lost-passport-saudi.html" lang="ar">ضاع جوازي وش اسوي</a>.</p>
+
+<h2>Have this ready</h2>
+<ul>
+<li>A photo or copy of your passport's data page (keep one on your phone from now on).</li>
+<li>Your iqama or visa number, and your hotel or employer details.</li>
+<li>When and where you noticed it was missing, and the last place you used it.</li>
+<li>Passport photos and your flight details if you need to travel soon.</li>
+</ul>
+<div class="tip">Never send money to someone who calls or messages saying they found your passport. Deal only with official channels: the police, Absher, Jawazat, your embassy and the place where you lost it.</div>
+
+<h2>How Dallati (ضالّتي) can help</h2>
+<p>Dallati is an independent Saudi lost-and-found app. It is <b>not affiliated</b> with Jawazat, Absher, any embassy or any airport, and it is not a way to report a lost passport: the official report goes through the channels above. Dallati helps when you lost something at a venue that has registered on it, such as a hotel, mall, hospital, restaurant or university: its staff log found items with a photo and a short description, you search by city and place from your phone, and you collect the item after answering a verification question. The staff member's number stays hidden, and the interface is available in 14 languages, which helps visitors who do not read Arabic.</p>
+<ul>
+<li>Free for individuals: <a href="https://apps.apple.com/app/id6831172490">iPhone app</a> or the <a href="/app/">web version</a>.</li>
+<li>For venues: currently free for private and government entities, with no card and no commitment. <a href="/subscribe.html">Register your venue</a>, see the <a href="/gov.html">government page</a>, or read our <a href="/en/lost-and-found-management-saudi-arabia.html">guide to running lost and found</a>.</li>
+<li>Cities in the app today: Riyadh, Jeddah, Makkah, Dammam and Abha.</li>
+</ul>
+<p>Lost your iqama as well? See <a href="/en/lost-iqama-saudi-arabia.html">Lost iqama in Saudi Arabia</a>.</p>
+
+<h2>Sources</h2>
+<p>Procedures come from the sources below and may change, so check Absher, Jawazat and your embassy before you rely on them:</p>
+<ul>
+<li><a href="https://saudigazette.com.sa/article/640267" rel="noopener">Saudi Gazette: reporting a lost passport on Absher and a lost iqama on Muqeem (February 2024)</a></li>
+<li><a href="https://cdn.saudigazette.com.sa/article/650800/SAUDI-ARABIA/Expatriates-passport-information-can-be-updated-through-Absher-for-a-fee-of-SR69" rel="noopener">Saudi Gazette: expatriates' passport information can be updated through Absher (April 2025)</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/lost-passport-residency-permit-or-digital-document-saudi-arabia-introduces-more-e-services-for-expats-and-visitors-1.100908210" rel="noopener">Gulf News: lost passport and residency permit e-services for expats and visitors (February 2024)</a></li>
+<li><a href="https://dfa.ie/irish-embassy/saudi-arabia/passports/top-passport-questions/lost-or-stolen-passports" rel="noopener">Embassy of Ireland, Saudi Arabia: lost or stolen passports</a></li>
+<li><a href="https://www.netherlandsworldwide.nl/passport-id-card/emergency-document/apply-saudi-arabia" rel="noopener">Netherlands Worldwide: applying for an emergency travel document in Saudi Arabia</a></li>
+</ul>
+""",
+"faq": [
+("How do I report a lost passport in Saudi Arabia?", "Residents can report the loss or theft of a passport through Absher. Embassies also usually ask for a written police report, so report it to the police as well and keep the confirmation."),
+("I am a tourist and lost my passport. What should I do?", "Report it to the nearest police station and get a written confirmation, then contact your embassy or consulate for an emergency travel document. Bring the police report, photos, proof of your flight and any proof of identity you have."),
+("Can I update my new passport in Absher online?", "Usually yes, through the employer's Absher account, but according to Saudi Gazette (April 2025) the online update is not available when the old passport was lost. In that case you need to visit Jawazat in person."),
+("Who issues my new passport?", "Your own country's embassy or consulate. Saudi authorities record the loss and update your residency file, but they do not issue foreign passports."),
+("I found my passport after reporting it. Can I use it?", "Ask your embassy before you use it. A passport reported lost is often cancelled, so the old one may no longer be valid for travel."),
+("Is Dallati connected to Jawazat, Absher or any embassy?", "No. Dallati (ضالّتي) is an independent app. Official reports go through the police, Absher, Jawazat and your embassy. Dallati helps if your passport was left at a venue registered on it and its staff logged it."),
 ],
 },
 ]

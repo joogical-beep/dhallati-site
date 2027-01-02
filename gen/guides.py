@@ -1621,7 +1621,7 @@ GUIDES = [
    ("وزارة الخارجية: خدمة إصدار جواز سفر (المفقود أو المسروق أو التالف)", "https://mofa.gov.sa/en/eservices/Pages/svc28.aspx"),
    ("Saudi Gazette: الإبلاغ عن فقدان الجواز عبر أبشر والإقامة عبر مقيم (فبراير 2024)", "https://saudigazette.com.sa/article/640267"),
   ],
-  "related": [("/guides/lost-iqama-saudi.html", "ضاعت الإقامة وش اسوي"), ("/guides/absher-lost-documents-report.html", "بلاغ مفقودات أبشر"), ("/blog/lost-wallet-what-to-do.html", "ضاعت محفظتك؟ وش تسوي"), ("/blog/airport-lost-and-found.html", "فقدت غرضك في المطار؟ دليل عام"), ("/guides/kkia-lost-and-found.html", "مفقودات مطار الملك خالد")],
+  "related": [("/guides/lost-iqama-saudi.html", "ضاعت الإقامة وش اسوي"), ("/guides/absher-lost-documents-report.html", "بلاغ مفقودات أبشر"), ("/blog/lost-wallet-what-to-do.html", "ضاعت محفظتك؟ وش تسوي"), ("/blog/airport-lost-and-found.html", "فقدت غرضك في المطار؟ دليل عام"), ("/guides/kkia-lost-and-found.html", "مفقودات مطار الملك خالد"), ("/en/lost-passport-saudi-arabia.html", "Lost passport in Saudi Arabia (English)")],
  },
  {
   "slug": "lost-iqama-saudi",
